@@ -38,7 +38,7 @@ B1 = {
          "fonte": "Van de Ven, A. H.; Poole, M. S. (1995). Explaining development and change in organizations. Academy of Management Review, 20(3). ACMP (2014). The Standard for Change Management."},
         {"t": "conceito", "titulo": "Três gestões, três resultados",
          "html": cards(("Gestão de projetos · entregas", "A solução pronta, testada e disponível, no prazo e no orçamento. A liberação acontece num dia."),
-                       ("Gestão da mudança · capacidades em uso", "Pessoas trabalhando do novo jeito, sem caminhos paralelos. A adoção leva semanas e meses."),
+                       ("Gestão da mudança · capacidades em uso", "Pessoas trabalhando do novo jeito, sem caminhos paralelos. A adoção exige semanas e meses."),
                        ("Gestão de portfólio · benefícios", "O resultado que justificou a decisão. Só se mede depois que a capacidade está em uso."))
                  + "<p>Quem mede apenas a entrega comemora a liberação e não percebe que o uso caiu na terceira semana. A capacidade em uso é a ponte entre a entrega e o benefício, e é exatamente ela que a equipe de mudança constrói.</p>",
          "fonte": "Material de referência do curso Lean Change Agent (leanchange.org)."},
@@ -156,7 +156,7 @@ B5 = {
                  + cards(("Truque", "Pouca incerteza: faça e acompanhe."), ("Experimento", "Incerteza real: teste em escala controlada, com medida."), ("Tarefa", "Algo conhecido e necessário: entra no plano.")),
          "fonte": "Little, J. (2014). Lean Change Management. Happy Melly Express."},
         case("Serviços financeiros · IA", "Morgan Stanley, 2023 a 2024", "Testar cada uso antes de liberar",
-             "<p>Ao levar um assistente de IA generativa aos assessores financeiros, a Morgan Stanley adotou uma disciplina: cada caso de uso passa por avaliações com especialistas antes de ser liberado, começando por resumos e evoluindo para outros usos à medida que a equipe aprendia. O resultado relatado pela empresa é a adoção do assistente por mais de 98% das equipes de assessores.</p>",
+             "<p>Ao implantar um assistente de IA generativa aos assessores financeiros, a Morgan Stanley adotou uma disciplina: cada caso de uso passa por avaliações com especialistas antes de ser liberado, começando por resumos e evoluindo para outros usos à medida que a equipe aprendia. O resultado relatado pela empresa é a adoção do assistente por mais de 98% das equipes de assessores.</p>",
              "Na adoção de IA, a confiança vem de testes visíveis e de critérios de qualidade definidos com quem usa.",
              "OpenAI, Morgan Stanley uses AI evals to shape the future of financial services; Morgan Stanley (2024), AI @ Morgan Stanley Debrief launch."),
         reflexao("e2.b5", [("Escreva uma hipótese para a mudança da sua ilha: acreditamos que, se fizermos…, com…, o resultado será…, e mediremos assim…", "Acreditamos que, se…"),
@@ -183,7 +183,7 @@ B6 = {
              "A difusão depende de quem adota primeiro e de como a mudança conversa com as crenças de cada grupo.",
              "Rogers, E. M. (2003). Diffusion of Innovations, 5ª ed., capítulo 1."),
         case("Biotecnologia · IA", "Moderna, 2023 a 2024", "Capacitação individual, coletiva e estrutural",
-             "<p>Para levar a IA generativa a toda a empresa, a Moderna combinou três frentes: treinamentos e escuta individual, um concurso de prompts que revelou cerca de cem usuários avançados, organizados como uma rede interna de campeões, e o envolvimento do presidente e do comitê executivo. Dois meses depois de adotar o ChatGPT Enterprise, a empresa contava 750 GPTs criados pelas áreas.</p>",
+             "<p>Para estender a IA generativa a toda a empresa, a Moderna combinou três frentes: treinamentos e escuta individual, um concurso de prompts que revelou cerca de cem usuários avançados, organizados como uma rede interna de campeões, e o envolvimento do presidente e do comitê executivo. Dois meses depois de adotar o ChatGPT Enterprise, a empresa contava 750 GPTs criados pelas áreas.</p>",
              "A capacitação ganha escala quando quem aprende primeiro passa a ensinar os colegas.",
              "OpenAI, Moderna case study."),
         reflexao("e2.b6", [("Pense numa reação forte que você já ouviu sobre uma mudança. Que informação ela trazia: porquê, querer, saber, conseguir ou sustentar?", ""),
@@ -202,7 +202,7 @@ B7 = {
               "Formular princípios guia simples."],
     "itens": [
         {"t": "conceito", "titulo": "Rede de agentes e princípios guia",
-         "html": "<p>Uma equipe pequena não alcança uma organização inteira sozinha. A rede de agentes de mudança leva a conversa para dentro das áreas: pessoas respeitadas pelos colegas, com tempo reconhecido e um canal direto com a equipe. Os princípios guia simples orientam as decisões quando ninguém está olhando. Um bom princípio cabe numa frase, começa por um verbo e explicita a escolha e a renúncia.</p>"
+         "html": "<p>Uma equipe pequena não alcança uma organização inteira sozinha. A rede de agentes de mudança conduz a conversa para dentro das áreas: pessoas respeitadas pelos colegas, com tempo reconhecido e um canal direto com a equipe. Os princípios guia simples orientam as decisões quando ninguém está olhando. Um bom princípio cabe numa frase, começa por um verbo e explicita a escolha e a renúncia.</p>"
                  + cards(("Patrocínio", "Dá direção e remove obstáculos."), ("Equipe de mudança", "Desenha, mede e aprende com os experimentos."), ("Rede de agentes", "Conduz a conversa dentro das áreas.")),
          "fonte": "Kristiansen, P.; Rasmussen, R. (2014). Building a Better Business Using the LEGO Serious Play Method. Wiley. Little, J. (2014)."},
         reflexao("e2.b7", [("Escreva um princípio guia para a equipe, com a escolha e a renúncia.", "Testar com quem vive a mudança antes de escalar. Escolha: … Renúncia: …"),

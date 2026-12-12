@@ -53,7 +53,7 @@
       {
        "t": "conceito",
        "titulo": "Três gestões, três resultados",
-       "html": "<div class=\"cards3\"><div><b>Gestão de projetos · entregas</b><p>A solução pronta, testada e disponível, no prazo e no orçamento. A liberação acontece num dia.</p></div><div><b>Gestão da mudança · capacidades em uso</b><p>Pessoas trabalhando do novo jeito, sem caminhos paralelos. A adoção leva semanas e meses.</p></div><div><b>Gestão de portfólio · benefícios</b><p>O resultado que justificou a decisão. Só se mede depois que a capacidade está em uso.</p></div></div><p>Quem mede apenas a entrega comemora a liberação e não percebe que o uso caiu na terceira semana. A capacidade em uso é a ponte entre a entrega e o benefício, e é exatamente ela que a equipe de mudança constrói.</p>",
+       "html": "<div class=\"cards3\"><div><b>Gestão de projetos · entregas</b><p>A solução pronta, testada e disponível, no prazo e no orçamento. A liberação acontece num dia.</p></div><div><b>Gestão da mudança · capacidades em uso</b><p>Pessoas trabalhando do novo jeito, sem caminhos paralelos. A adoção exige semanas e meses.</p></div><div><b>Gestão de portfólio · benefícios</b><p>O resultado que justificou a decisão. Só se mede depois que a capacidade está em uso.</p></div></div><p>Quem mede apenas a entrega comemora a liberação e não percebe que o uso caiu na terceira semana. A capacidade em uso é a ponte entre a entrega e o benefício, e é exatamente ela que a equipe de mudança constrói.</p>",
        "fonte": "Material de referência do curso Lean Change Agent (leanchange.org)."
       },
       {
@@ -356,7 +356,7 @@
        "setor": "Serviços financeiros · IA",
        "empresa": "Morgan Stanley, 2023 a 2024",
        "titulo": "Testar cada uso antes de liberar",
-       "html": "<p>Ao levar um assistente de IA generativa aos assessores financeiros, a Morgan Stanley adotou uma disciplina: cada caso de uso passa por avaliações com especialistas antes de ser liberado, começando por resumos e evoluindo para outros usos à medida que a equipe aprendia. O resultado relatado pela empresa é a adoção do assistente por mais de 98% das equipes de assessores.</p>",
+       "html": "<p>Ao implantar um assistente de IA generativa aos assessores financeiros, a Morgan Stanley adotou uma disciplina: cada caso de uso passa por avaliações com especialistas antes de ser liberado, começando por resumos e evoluindo para outros usos à medida que a equipe aprendia. O resultado relatado pela empresa é a adoção do assistente por mais de 98% das equipes de assessores.</p>",
        "licao": "Na adoção de IA, a confiança vem de testes visíveis e de critérios de qualidade definidos com quem usa.",
        "fonte": "OpenAI, Morgan Stanley uses AI evals to shape the future of financial services; Morgan Stanley (2024), AI @ Morgan Stanley Debrief launch."
       },
@@ -416,7 +416,7 @@
        "setor": "Biotecnologia · IA",
        "empresa": "Moderna, 2023 a 2024",
        "titulo": "Capacitação individual, coletiva e estrutural",
-       "html": "<p>Para levar a IA generativa a toda a empresa, a Moderna combinou três frentes: treinamentos e escuta individual, um concurso de prompts que revelou cerca de cem usuários avançados, organizados como uma rede interna de campeões, e o envolvimento do presidente e do comitê executivo. Dois meses depois de adotar o ChatGPT Enterprise, a empresa contava 750 GPTs criados pelas áreas.</p>",
+       "html": "<p>Para estender a IA generativa a toda a empresa, a Moderna combinou três frentes: treinamentos e escuta individual, um concurso de prompts que revelou cerca de cem usuários avançados, organizados como uma rede interna de campeões, e o envolvimento do presidente e do comitê executivo. Dois meses depois de adotar o ChatGPT Enterprise, a empresa contava 750 GPTs criados pelas áreas.</p>",
        "licao": "A capacitação ganha escala quando quem aprende primeiro passa a ensinar os colegas.",
        "fonte": "OpenAI, Moderna case study."
       },
@@ -483,7 +483,7 @@
       {
        "t": "conceito",
        "titulo": "Rede de agentes e princípios guia",
-       "html": "<p>Uma equipe pequena não alcança uma organização inteira sozinha. A rede de agentes de mudança leva a conversa para dentro das áreas: pessoas respeitadas pelos colegas, com tempo reconhecido e um canal direto com a equipe. Os princípios guia simples orientam as decisões quando ninguém está olhando. Um bom princípio cabe numa frase, começa por um verbo e explicita a escolha e a renúncia.</p><div class=\"cards3\"><div><b>Patrocínio</b><p>Dá direção e remove obstáculos.</p></div><div><b>Equipe de mudança</b><p>Desenha, mede e aprende com os experimentos.</p></div><div><b>Rede de agentes</b><p>Conduz a conversa dentro das áreas.</p></div></div>",
+       "html": "<p>Uma equipe pequena não alcança uma organização inteira sozinha. A rede de agentes de mudança conduz a conversa para dentro das áreas: pessoas respeitadas pelos colegas, com tempo reconhecido e um canal direto com a equipe. Os princípios guia simples orientam as decisões quando ninguém está olhando. Um bom princípio cabe numa frase, começa por um verbo e explicita a escolha e a renúncia.</p><div class=\"cards3\"><div><b>Patrocínio</b><p>Dá direção e remove obstáculos.</p></div><div><b>Equipe de mudança</b><p>Desenha, mede e aprende com os experimentos.</p></div><div><b>Rede de agentes</b><p>Conduz a conversa dentro das áreas.</p></div></div>",
        "fonte": "Kristiansen, P.; Rasmussen, R. (2014). Building a Better Business Using the LEGO Serious Play Method. Wiley. Little, J. (2014)."
       },
       {
