@@ -107,7 +107,7 @@ B3 = {
                  + "<p>O erro mais comum é começar pela solução. O motor obriga a ordem: primeiro entender, depois escolher entre opções e, por fim, testar. A revisão de cada experimento gera novos insights, e o ciclo recomeça.</p>",
          "fonte": "Little, J. (2014). Lean Change Management. Happy Melly Express."},
         case("Aeroespacial · dados", "Airbus Skywise, 2015 a 2018", "Começar por um problema real e crescer em ciclos",
-             "<p>A plataforma de dados Skywise nasceu de um problema concreto: o aumento da cadência de produção do A350, por volta de 2015, que exigia enxergar gargalos em toda a cadeia de fornecimento. Com a Palantir, a Airbus integrou dados de várias fontes num modelo único e usou o primeiro caso para destravar a produção. Só depois, em 2017, abriu a plataforma às companhias aéreas no Salão de Le Bourget, e em 2018 estendeu-a aos fornecedores.</p>"
+             "<p>A plataforma de dados Skywise nasceu de um problema concreto: o aumento da cadência de produção do A350, por volta de 2015, que exigia enxergar gargalos em toda a cadeia de fornecimento. Com a Palantir, a Airbus integrou dados de várias fontes num modelo único e usou o primeiro caso para acelerar a produção. Só depois, em 2017, abriu a plataforma às companhias aéreas no Salão de Le Bourget, e em 2018 estendeu-a aos fornecedores.</p>"
              "<p>A sequência é a do motor: um insight sobre um problema real, uma opção testada em escala controlada e a expansão a partir do que funcionou.</p>",
              "Uma rede de dados e IA cresce melhor a partir de um caso de uso que a área sente, e não a partir da plataforma.",
              "Airbus (2017), Airbus launches Skywise; Airbus (2018), Airbus extends Skywise to suppliers; CIO.com, Airbus CIO plan to disrupt aviation with data."),
@@ -137,7 +137,7 @@ B4 = {
         case("Indústria · produtos digitais", "GE Digital e Predix, 2015 a 2022", "Uma plataforma que as próprias áreas não adotaram",
              "<p>Em 2015, a GE criou a GE Digital para transformar o Predix na plataforma de internet industrial da companhia, com a ambição de grandes receitas de software. A plataforma foi construída de forma centralizada e oferecida às unidades de negócio, como aviação e energia. Analistas registraram que a GE não conseguiu persuadir as próprias divisões industriais a adotar o Predix, e a centralização afastou o software do equipamento que ele deveria servir. Em 2022, o nome Predix foi retirado e parte da tecnologia passou a compor outra linha de produtos.</p>",
              "Um produto digital interno precisa da perspectiva de quem vai usá-lo desde a primeira conversa, e não apenas no lançamento.",
-             "TechTarget, Predix platform may benefit from GE Digital spinoff; Harvard Digital Initiative, GE Digital: One Size Fits None; Wikipedia, Predix (software)."),
+             "TechTarget, Predix platform may benefit from GE Digital spinoff; Harvard Digital Initiative, GE Digital: One Size Fits None."),
         reflexao("e1.b4", [("Na paisagem da sua ilha, qual perspectiva ainda não foi ouvida, e o que ela diria sobre a mudança?", ""),
                            ("Qual força de bloqueio, se reduzida, liberaria a adoção mais do que qualquer pressão adicional?", "")]),
     ]}
@@ -152,14 +152,14 @@ B5 = {
               "Relatar um experimento ao patrocínio em uma página."],
     "itens": [
         {"t": "conceito", "titulo": "A hipótese de mudança",
-         "html": "<p>Um experimento de mudança começa por uma hipótese no formato: <b>acreditamos que, se fizermos X, com tal grupo, o resultado será Y, e mediremos assim</b>. A escala controlada protege a organização e as pessoas: começa-se com quem quer testar, num prazo curto, com critério claro de continuar, ajustar ou parar.</p>"
-                 + cards(("Truque", "Pouca incerteza: faça e acompanhe."), ("Experimento", "Incerteza real: teste em escala controlada, com medida."), ("Tarefa", "Algo conhecido e necessário: entra no plano.")),
+         "html": "<p>Um experimento de mudança começa por uma hipótese no formato: <b>achamos que, se fizermos X, com tal grupo, o resultado será Y, e mediremos assim</b>. A escala controlada protege a organização e as pessoas: começa-se com quem quer testar, num prazo curto, com critério claro de continuar, ajustar ou parar.</p>"
+                 + cards(("Tarefa", "Baixa incerteza: realizar."), ("Experimento", "Incerteza moderada: aprender, em escala controlada e com medida."), ("Truque", "Incerteza extrema: tornar o problema visível.")),
          "fonte": "Little, J. (2014). Lean Change Management. Happy Melly Express."},
         case("Serviços financeiros · IA", "Morgan Stanley, 2023 a 2024", "Testar cada uso antes de liberar",
              "<p>Ao implantar um assistente de IA generativa aos assessores financeiros, a Morgan Stanley adotou uma disciplina: cada caso de uso passa por avaliações com especialistas antes de ser liberado, começando por resumos e evoluindo para outros usos à medida que a equipe aprendia. O resultado relatado pela empresa é a adoção do assistente por mais de 98% das equipes de assessores.</p>",
              "Na adoção de IA, a confiança vem de testes visíveis e de critérios de qualidade definidos com quem usa.",
              "OpenAI, Morgan Stanley uses AI evals to shape the future of financial services; Morgan Stanley (2024), AI @ Morgan Stanley Debrief launch."),
-        reflexao("e2.b5", [("Escreva uma hipótese para a mudança da sua ilha: acreditamos que, se fizermos…, com…, o resultado será…, e mediremos assim…", "Acreditamos que, se…"),
+        reflexao("e2.b5", [("Escreva uma hipótese para a mudança da sua ilha: achamos que, se fizermos…, com…, o resultado será…, e mediremos assim…", "Achamos que, se…"),
                            ("Que critério faria vocês pararem o experimento?", "")]),
     ]}
 
@@ -204,7 +204,7 @@ B7 = {
         {"t": "conceito", "titulo": "Rede de agentes e princípios guia",
          "html": "<p>Uma equipe pequena não alcança uma organização inteira sozinha. A rede de agentes de mudança conduz a conversa para dentro das áreas: pessoas respeitadas pelos colegas, com tempo reconhecido e um canal direto com a equipe. Os princípios guia simples orientam as decisões quando ninguém está olhando. Um bom princípio cabe numa frase, começa por um verbo e explicita a escolha e a renúncia.</p>"
                  + cards(("Patrocínio", "Dá direção e remove obstáculos."), ("Equipe de mudança", "Desenha, mede e aprende com os experimentos."), ("Rede de agentes", "Conduz a conversa dentro das áreas.")),
-         "fonte": "Kristiansen, P.; Rasmussen, R. (2014). Building a Better Business Using the LEGO Serious Play Method. Wiley. Little, J. (2014)."},
+         "fonte": "Little, J. (2014). Lean Change Management. Happy Melly Express; material oficial do curso Lean Change Agent (leanchange.org)."},
         reflexao("e2.b7", [("Escreva um princípio guia para a equipe, com a escolha e a renúncia.", "Testar com quem vive a mudança antes de escalar. Escolha: … Renúncia: …"),
                            ("Que papel da rede de agentes faz mais falta hoje na mudança que você acompanha?", "")]),
     ]}

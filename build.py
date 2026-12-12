@@ -328,12 +328,31 @@ def barra():
             '<button type="button" class="btn btn--sec" data-imprimir>Imprimir ou salvar em PDF</button></div>')
 
 
+def materiais_html(n, enc):
+    """Slides do dia em PDF: o arquivo só entra no site depois do encerramento do dia (src/materiais)."""
+    nome = f"Embraer_LCM_Dia-{n}_Slides.pdf"
+    src = os.path.join(RAIZ, "src", "materiais", nome)
+    base = 'style="display:block;border-radius:12px;padding:14px 16px;margin:14px 0 4px;text-decoration:none'
+    if os.path.exists(src):
+        dst = os.path.join(RAIZ, "docs", "materiais"); os.makedirs(dst, exist_ok=True)
+        shutil.copy(src, os.path.join(dst, nome))
+        return (f'<a class="mat" href="materiais/{nome}" download {base};background:var(--tinta);color:#fff">'
+                f'<b style="display:block;font-size:12px;letter-spacing:.12em;color:#E7C972">SLIDES DO DIA {n} · PDF</b>'
+                f'<span style="font-size:17px;font-weight:700">Baixar os slides do Dia {n}</span></a>')
+    return (f'<div class="mat" {base};border:2px dashed #C9BFB2;color:var(--tinta)">'
+            f'<b style="display:block;font-size:12px;letter-spacing:.12em;color:#8D8377">SLIDES DO DIA {n} · PDF</b>'
+            f'<span style="font-size:16px;font-weight:700">Disponíveis ao fim do Dia {n}</span>'
+            f'<span style="display:block;font-size:14px">O arquivo entra aqui depois das 17h de {e(enc["data"])}.</span></div>')
+
+
 def encontro_html(enc):
     n = enc["n"]
     fst = f';--foto:url({img_url(f"e{n}.jpg")})'
     o = f'<section class="capa capa--foto" style="--tom:{enc["tom"]}{fst}"><p class="capa__k">DIA {n} · {e(enc["data"].upper())} · SÃO JOSÉ DOS CAMPOS</p><h1>{enc["titulo"]}</h1>'
     o += f'<p class="capa__l">{e(enc["lede"])}</p></section>'
     o += '<section class="bloco bloco--abre"><div class="capaz"><b>Ao término deste dia, os participantes serão capazes de:</b><ol>' + "".join(f"<li>{e(x)}</li>" for x in enc["capaz"]) + "</ol></div>"
+    if not PROF:
+        o += materiais_html(n, enc)
     o += "<h3>Onde estamos no caminho</h3>" + caminho_html(n)
     o += '<h3>Neste dia</h3><ol class="indice">' + "".join(f'<li style="--tom:{b["tom"]}"><a href="#{b["id"]}"><b>{e(b["num"])}</b> {e(b["nome"])}</a><span>{e(b.get("constroi", ""))}</span></li>' for b in enc["blocos"]) + "</ol>"
     if not PROF:
