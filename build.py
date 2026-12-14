@@ -377,6 +377,111 @@ def fontes(inline):
     return o
 
 
+# ---------- Centro de conceitos (Dia 2): três estações com autocorreção ----------
+CENTROS_CSS = """
+.centros .ilhas{display:flex;flex-wrap:wrap;gap:10px;margin:8px 0 18px}
+.centros .ilhas button{font:inherit;font-weight:700;font-size:15px;padding:10px 16px;border-radius:22px;border:2px solid var(--linha);background:#fff;color:var(--tinta);cursor:pointer}
+.centros .ilhas button[aria-pressed=true]{background:var(--tinta);border-color:var(--tinta);color:#FBEEE5}
+.est-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:10px 0 22px}
+@media (max-width:760px){.est-cards{grid-template-columns:1fr}}
+.est-card{display:flex;flex-direction:column;gap:6px;text-decoration:none;color:#FBEEE5;background:var(--tom);border-radius:16px;padding:18px 18px 16px;position:relative}
+.est-card b{font-size:22px;color:#fff}.est-card i{font-style:normal;font-size:15px;opacity:.92}
+.est-card .k{font-size:12px;letter-spacing:.14em;font-weight:700;opacity:.85}
+.est-card .ok-selo{position:absolute;top:14px;right:14px;background:#fff;color:var(--tom);border-radius:14px;padding:2px 10px;font-size:13px;font-weight:700}
+.est-topo{display:flex;align-items:center;gap:16px;flex-wrap:wrap;background:var(--tom);color:#FBEEE5;border-radius:16px;padding:18px 20px;margin:18px 0}
+.est-topo .disco{width:58px;height:58px;border-radius:50%;background:rgba(255,255,255,.16);display:flex;align-items:center;justify-content:center;flex:none}
+.est-topo h1{color:#fff;margin:0;font-size:28px}.est-topo p{margin:2px 0 0}
+.est-topo .k{font-size:12px;letter-spacing:.14em;font-weight:700;opacity:.85}
+.est-topo .ilha-nome{margin-left:auto;font-weight:700;background:rgba(255,255,255,.16);padding:6px 14px;border-radius:16px}
+.parte{background:#fff;border-radius:16px;padding:18px 20px;margin:0 0 16px;border:1.5px solid var(--linha)}
+.parte h2{font-size:21px;margin:0 0 2px}.parte .instr{margin:0 0 12px;color:var(--fraco);font-size:15px}
+.it{padding:12px 0;border-top:1px solid #EFE8DD;line-height:1.9}.it:first-of-type{border-top:0}
+.it .tit{display:block;font-weight:700;color:var(--tinta);line-height:1.4;margin-bottom:2px}
+.it .lac{display:inline-block;margin:2px 4px;vertical-align:middle}
+.it .lac small{display:block;font-size:12px;font-weight:700;letter-spacing:.1em;color:var(--fraco);line-height:1.2}
+.it select{font:inherit;font-size:16px;font-weight:700;color:var(--tinta);padding:6px 10px;border-radius:10px;border:2px solid #D9CFC2;background:#FBF8F3;max-width:100%}
+.it select.ok{border-color:#2E7D4F;background:#E8F4EC}.it select.erro{border-color:#C62828;background:#FCEBEA}
+.it .resp{display:inline-block;margin-left:6px;font-size:14px;font-weight:700;color:#2E7D4F}
+.it .porque{display:block;margin:6px 0 0;padding:8px 12px;border-left:4px solid var(--tom);background:#FAF7F1;font-size:15px;line-height:1.5;border-radius:0 10px 10px 0}
+.it .porque[hidden]{display:none}
+.linha-lac{display:flex;flex-wrap:wrap;gap:6px 18px;margin:6px 0 0}.linha-lac .lac{margin:0}
+.historia{font-size:17px;background:#FAF7F1;border-radius:12px;padding:12px 16px;margin:0 0 6px}
+.curva{width:100%;max-width:640px;height:auto;display:block;margin:4px auto 10px}
+.acoes-c{display:flex;align-items:center;flex-wrap:wrap;gap:14px;margin:6px 0 16px}
+.acoes-c .btn{width:auto}.placar{font-weight:700;color:var(--tinta);font-size:17px}
+.festa{display:flex;align-items:center;gap:14px;background:#E8F4EC;border:2px solid #2E7D4F;border-radius:14px;padding:14px 18px;margin:0 0 16px;color:#1E5435;font-weight:700;font-size:18px}
+.festa[hidden],.placar[hidden],.btn[hidden]{display:none!important}
+.postit{background:#FBE7A1;border-radius:4px;padding:16px 18px;box-shadow:0 2px 0 #E8D27E;margin:6px 0 18px;transform:rotate(-.6deg);max-width:560px}
+.postit b{display:block;font-size:12px;letter-spacing:.12em;color:#7A5A00}.postit p{margin:4px 0 0;font-size:18px;font-weight:700;color:var(--tinta);line-height:1.4}
+.fonte-c{font-size:13px;color:var(--fraco);margin:0 0 20px}
+.confete{position:fixed;inset:0;pointer-events:none;z-index:50}
+"""
+
+
+def centros_html():
+    c = json.load(open(os.path.join(RAIZ, "src", "centros.json"), encoding="utf-8"))
+    ilhas = ["ELEVATE", "Spokes de Dados e IA", "Adoção de IA", "Produtos Digitais"]
+    k = lambda t: base64.b64encode(t.encode("utf-8")).decode()
+    h = ('<div class="centros" data-centros><section data-hub>'
+         '<section class="capa" style="--tom:#B04A1C"><p class="capa__k">DIA 2 · CENTRO DE CONCEITOS</p>'
+         '<h1>Três lentes, <em>três níveis</em></h1><p class="capa__l">Cada estação traz uma lente: Rogers para a organização, Satir para os times, ADKAR para as pessoas. '
+         'Resolvam em ilha, cliquem em <b>Corrigir</b> e confiram. Antes de trocar de estação, colem o post-it na folha da estação.</p></section>'
+         '<section class="bloco bloco--abre"><h2>Qual é a sua <em>ilha</em>?</h2><div class="ilhas">'
+         + "".join(f'<button type="button" data-ilha="{e(i)}" aria-pressed="false">{e(i)}</button>' for i in ilhas) +
+         '</div><h2>Escolham a <em>estação</em> em que a ilha está</h2><div class="est-cards">')
+    for s in c["estacoes"]:
+        h += (f'<a class="est-card" href="#{s["id"]}" style="--tom:{s["cor"]}"><span class="k">ESTAÇÃO {s["n"]} · {e(s["nivel"].upper())}</span>'
+              f'{icone(s["icone"], "#FFFFFF", 34, 1.6)}<b>{e(s["lente"])}</b><i>{e(s["modelo"])}</i><i>“{e(s["pergunta"])}”</i>'
+              f'<span class="ok-selo" data-selo="{s["id"]}" hidden>Concluída</span></a>')
+    h += ('</div><p class="placar">Estações concluídas neste aparelho: <span data-total>0 de 3</span></p>'
+          '<p class="fonte-c">Oito minutos por estação. Ao sinal, a ilha passa para a próxima estação. As respostas ficam só neste aparelho.</p></section></section>')
+    for s in c["estacoes"]:
+        h += (f'<section class="bloco" id="est-{s["id"]}" data-estacao="{s["id"]}" style="--tom:{s["cor"]}" hidden>'
+              f'<div class="est-topo"><span class="disco">{icone(s["icone"], "#FFFFFF", 32, 1.6)}</span>'
+              f'<div><span class="k">ESTAÇÃO {s["n"]} · {e(s["nivel"].upper())} · OITO MINUTOS</span><h1>{e(s["lente"])}: {e(s["modelo"].lower() if s["id"] != "adkar" else s["modelo"].lower())}</h1>'
+              f'<p>“{e(s["pergunta"])}”</p></div><span class="ilha-nome" data-ilha-nome></span></div>')
+        if s.get("historia"):
+            h += f'<p class="historia">{e(s["historia"])}</p>'
+        for pt in s["partes"]:
+            h += f'<div class="parte"><h2>{e(pt["titulo"])}</h2><p class="instr">{e(pt["instrucao"])}</p>'
+            if pt.get("curva"):
+                pts = [(95, 140), (178, 152), (262, 224), (330, 200), (430, 125), (560, 92)]
+                h += ('<svg class="curva" viewBox="0 0 640 260" role="img" aria-label="Curva de Satir com seis pontos numerados">'
+                      '<line x1="34" y1="244" x2="620" y2="244" stroke="#8D8377" stroke-width="1.5"/><line x1="34" y1="244" x2="34" y2="40" stroke="#8D8377" stroke-width="1.5"/>'
+                      '<text x="40" y="34" font-size="14" fill="#8D8377" font-family="Poppins">desempenho</text><text x="586" y="238" font-size="14" fill="#8D8377" font-family="Poppins">tempo</text>'
+                      '<path d="M40,140 L150,140 C172,140 182,150 196,170 C214,198 236,226 262,226 C292,226 310,212 330,198 C372,168 400,140 440,121 C480,102 510,92 610,92" fill="none" stroke="#6B4A6E" stroke-width="4" stroke-linecap="round"/>'
+                      + "".join(f'<circle cx="{x}" cy="{y}" r="15" fill="#E5662C"/><text x="{x}" y="{y+5}" text-anchor="middle" font-size="15" font-weight="700" fill="#fff" font-family="Poppins">{i+1}</text>' for i, (x, y) in enumerate(pts))
+                      + '</svg>')
+            bancos = {b: sorted(v, key=lambda t: t.lower()) for b, v in pt["bancos"].items()}
+            for it in pt["itens"]:
+                h += '<div class="it">'
+                if it.get("titulo"):
+                    h += f'<span class="tit">{e(it["titulo"])}</span>'
+                linha = ""
+                for frag in it["partes"]:
+                    if isinstance(frag, str):
+                        h += e(frag)
+                    else:
+                        opts = "".join(f'<option>{e(o)}</option>' for o in bancos[frag.get("b", "_")])
+                        rot = f'<small>{e(frag["rot"])}</small>' if frag.get("rot") else ""
+                        sel = f'<span class="lac">{rot}<select data-k="{k(frag["r"])}" aria-label="{e(frag.get("rot", "Resposta"))}"><option value="">Escolha…</option>{opts}</select></span>'
+                        if frag.get("rot"):
+                            linha += sel
+                        else:
+                            h += sel
+                if linha:
+                    h += f'<span class="linha-lac">{linha}</span>'
+                h += f'<span class="porque" data-porque hidden>{e(it["porque"])}</span></div>'
+            h += '</div>'
+        h += ('<div class="acoes-c"><button type="button" class="btn" data-corrigir>Corrigir</button>'
+              '<span class="placar" data-placar hidden></span><button type="button" class="btn btn--sec" data-ver hidden>Ver as respostas</button></div>'
+              f'<div class="festa" data-festa hidden>{icone("party-popper", "#1E5435", 34, 1.8)}<span>Tudo certo! Comemorem com a ilha, e partam para o post-it.</span></div>'
+              f'<div class="postit"><b>ANTES DE TROCAR DE ESTAÇÃO · POST-IT NA FOLHA DA ESTAÇÃO</b><p>{e(s["postit"])}</p></div>'
+              f'<p class="fonte-c">Fonte: {e(s["fonte"])}</p>'
+              '<p><a class="btn btn--sec" href="#">Voltar às estações</a></p></section>')
+    h += '</div>'
+    return h
+
 
 if PROF:
     MARCA = "data:image/png;base64," + base64.b64encode(open(os.path.join(RAIZ, "src", "logo-gt-mark.png"), "rb").read()).decode()
@@ -457,4 +562,7 @@ else:
           '<div data-p-lista></div></div></section>')
     open(os.path.join(D, "painel.html"), "w", encoding="utf-8").write(pagina(f"Painel de dúvidas · {TITULO}", pn, "painel", F, PAINEL_JS))
     open(os.path.join(D, "mentoria.html"), "w", encoding="utf-8").write(pagina(f"{TITULO} · Mentoria", m, "mentoria", F))
+    CENTROS_JS = open(os.path.join(RAIZ, "src", "centros.js"), encoding="utf-8").read()
+    open(os.path.join(D, "centros.html"), "w", encoding="utf-8").write(
+        pagina(f"Centro de conceitos · {TITULO}", "<style>" + CENTROS_CSS + "</style>" + centros_html(), "centros", F, CENTROS_JS, n_enc=2))
     print("site ok")

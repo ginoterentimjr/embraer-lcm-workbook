@@ -1,0 +1,123 @@
+{
+  "titulo": "Centro de conceitos: três lentes, três níveis",
+  "estacoes": [
+    {
+      "id": "rogers",
+      "n": 1,
+      "lente": "Rogers",
+      "nivel": "Organização",
+      "modelo": "Difusão de inovações",
+      "cor": "#B04A1C",
+      "icone": "network",
+      "pergunta": "Por onde a adoção se espalha na organização?",
+      "postit": "Quem são os adotantes iniciais da mudança da sua ilha?",
+      "fonte": "Rogers, E. M. (2003). Diffusion of Innovations. 5. ed. New York: Free Press. Moore, G. A. (1991). Crossing the Chasm. New York: HarperBusiness.",
+      "partes": [
+        {
+          "titulo": "A difusão é um processo social",
+          "instrucao": "Completem a definição com o banco de palavras.",
+          "bancos": {"_": ["canais", "inovação", "sistema social", "tempo", "anúncio", "treinamento"]},
+          "itens": [
+            {
+              "partes": ["Difusão é o processo pelo qual uma ", {"r": "inovação"}, " é comunicada por meio de certos ", {"r": "canais"}, ", ao longo do ", {"r": "tempo"}, ", entre os membros de um ", {"r": "sistema social"}, "."],
+              "porque": "Para Rogers, a adoção se espalha pela conversa entre as pessoas de um sistema social, e leva tempo. O anúncio informa; a maioria adota quando vê colegas que já usam."
+            }
+          ]
+        },
+        {
+          "titulo": "Os segmentos de adoção",
+          "instrucao": "Escolham o nome de cada segmento pelo percentual.",
+          "bancos": {"_": ["Adotantes iniciais", "Inovadores", "Maioria inicial", "Maioria tardia", "Retardatários"]},
+          "itens": [
+            {"partes": ["2,5% das pessoas, as primeiras a experimentar: ", {"r": "Inovadores"}], "porque": "Os inovadores experimentam qualquer novidade. Ajudam a testar, mas a maioria não se espelha neles."},
+            {"partes": ["13,5%, respeitados pelos colegas, que adotam cedo: ", {"r": "Adotantes iniciais"}], "porque": "Os adotantes iniciais são a rede de influência. São os primeiros parceiros de um experimento de adoção, como as áreas que pediram um spoke antes das outras."},
+            {"partes": ["34%, que adotam quando veem colegas parecidos usando: ", {"r": "Maioria inicial"}], "porque": "Entre os adotantes iniciais e a maioria inicial está a passagem crítica (Moore, 1991). A mudança que não atravessa esse ponto estaciona, mesmo com a expansão no papel."}
+          ]
+        },
+        {
+          "titulo": "Os cinco atributos que aceleram a adoção",
+          "instrucao": "Liguem cada situação ao atributo que ela ilustra.",
+          "bancos": {"_": ["Compatibilidade", "Complexidade", "Experimentação", "Observabilidade", "Vantagem relativa"]},
+          "itens": [
+            {"partes": ["Se a plataforma corporativa de IA não for percebida como melhor que a ferramenta de fora, as pessoas continuam usando a de fora. ", {"r": "Vantagem relativa"}], "porque": "Vantagem relativa é o quanto a novidade parece melhor que o jeito atual, na percepção de quem usa. Foi o alerta da turma no Dia 1 sobre ferramentas fora do ambiente seguro."},
+            {"partes": ["O spoke é adotado mais depressa quando conversa com a rotina, os valores e as necessidades da área. ", {"r": "Compatibilidade"}], "porque": "Compatibilidade é o encaixe com o que a área já faz e valoriza. Quanto maior o encaixe, menor o esforço de adoção."},
+            {"partes": ["Quanto mais difícil de entender e de usar, mais lenta a adoção. Por isso a turma sugeriu capacitar no negócio antes de capacitar na IA. ", {"r": "Complexidade"}], "porque": "Complexidade é o único atributo que atua contra a adoção: quanto maior, mais lenta ela é."},
+            {"partes": ["A área testa em pequena escala antes de se comprometer, como um piloto com doze pessoas durante duas semanas. ", {"r": "Experimentação"}], "porque": "Experimentação é a possibilidade de testar sem risco. Reduz a incerteza de quem ainda não decidiu, e é a base do Lean Change."},
+            {"partes": ["Os resultados ficam visíveis para os outros, como a engenharia mostrando um ciclo de desenvolvimento seis meses menor. ", {"r": "Observabilidade"}], "porque": "Observabilidade é o quanto os resultados são vistos por quem ainda não adotou. A maioria adota quando enxerga o ganho de colegas parecidos."}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "satir",
+      "n": 2,
+      "lente": "Satir",
+      "nivel": "Times",
+      "modelo": "Curva da mudança",
+      "cor": "#6B4A6E",
+      "icone": "users",
+      "pergunta": "Em que fase da mudança o time está?",
+      "postit": "Em que fase está hoje o time mais afetado pela mudança da sua ilha?",
+      "fonte": "Satir, V.; Banmen, J.; Gerber, J.; Gomori, M. (1991). The Satir Model. Palo Alto: Science and Behavior Books. Weinberg, G. M. (1997). Quality Software Management, v. 4.",
+      "partes": [
+        {
+          "titulo": "As fases na curva",
+          "instrucao": "Escolham o nome da fase em cada ponto da curva.",
+          "curva": true,
+          "bancos": {"_": ["Caos", "Elemento estranho", "Ideia transformadora", "Integração e prática", "Novo status quo", "Status quo"]},
+          "itens": [
+            {"partes": ["Ponto 1 ", {"r": "Status quo"}], "porque": "O desempenho é estável e conhecido. Ninguém questiona o jeito atual."},
+            {"partes": ["Ponto 2 ", {"r": "Elemento estranho"}], "porque": "Algo de fora rompe o equilíbrio. A primeira reação costuma ser defender o jeito atual."},
+            {"partes": ["Ponto 3 ", {"r": "Caos"}], "porque": "O desempenho cai e fica imprevisível. É a fase que mais pede apoio próximo, e a que os relatórios costumam esconder."},
+            {"partes": ["Ponto 4 ", {"r": "Ideia transformadora"}], "porque": "Alguém encontra o sentido do novo jeito, e a queda para."},
+            {"partes": ["Ponto 5 ", {"r": "Integração e prática"}], "porque": "O time pratica, erra menos a cada semana e o desempenho sobe."},
+            {"partes": ["Ponto 6 ", {"r": "Novo status quo"}], "porque": "O novo jeito se estabiliza, em geral acima do anterior."}
+          ]
+        },
+        {
+          "titulo": "O que se ouve em cada fase",
+          "instrucao": "Liguem cada frase à fase em que ela costuma ser dita.",
+          "bancos": {"_": ["Caos", "Elemento estranho", "Ideia transformadora", "Integração e prática", "Novo status quo", "Status quo"]},
+          "itens": [
+            {"partes": ["“O relatório mostra semáforo verde e licenças distribuídas, e ninguém sabe direito o que fazer.” ", {"r": "Caos"}], "porque": "Foi a palavra que ficou guardada no Dia 1: a entrega está feita, a capacidade ainda não está em uso."},
+            {"partes": ["“Sempre fechamos o mês com as nossas planilhas, e funciona.” ", {"r": "Status quo"}], "porque": "O jeito atual funciona para quem o construiu. Ainda não há motivo percebido para mudar."},
+            {"partes": ["“Chegou o padrão global: o jeito que a nossa área construiu deixa de valer?” ", {"r": "Elemento estranho"}], "porque": "O padrão de fora toca o poder e a identidade da área, como a turma apontou no quadro 7S do ELEVATE."},
+            {"partes": ["“Entendemos: o dado da reunião de decisão tem de vir do sistema, e não da planilha paralela. Agora tudo encaixa.” ", {"r": "Ideia transformadora"}], "porque": "O time encontra o sentido do novo jeito no próprio trabalho, e não no anúncio."},
+            {"partes": ["“Ainda erramos, mas a cada semana mais decisões saem com o dado do sistema.” ", {"r": "Integração e prática"}], "porque": "A prática melhora o desempenho semana a semana, com tropeços cada vez menores."},
+            {"partes": ["“Ninguém lembra como era decidir sem o painel.” ", {"r": "Novo status quo"}], "porque": "O novo jeito se tornou o jeito normal da área."}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "adkar",
+      "n": 3,
+      "lente": "ADKAR",
+      "nivel": "Indivíduos",
+      "modelo": "Cinco elementos da mudança individual",
+      "cor": "#2E6E5E",
+      "icone": "user",
+      "pergunta": "Que elemento falta a esta pessoa?",
+      "postit": "Que elemento mais falta hoje às pessoas afetadas pela mudança da sua ilha?",
+      "fonte": "Hiatt, J. (2006). ADKAR: a model for change in business, government and our community. Loveland: Prosci.",
+      "historia": "Uma área de suprimentos recebeu a plataforma corporativa de IA há três meses. Cinco pessoas da mesma área, cinco momentos diferentes. Caso fictício, apenas ilustrativo.",
+      "partes": [
+        {
+          "titulo": "Cinco pessoas, cinco momentos",
+          "instrucao": "Para cada pessoa, escolham o elemento que falta e a reação que essa falta provoca.",
+          "bancos": {
+            "elem": ["Conhecimento", "Consciência", "Desejo", "Habilidade", "Reforço"],
+            "reac": ["Ansiedade e medo", "Confusão", "Frustração", "Regressão", "Resistência"]
+          },
+          "itens": [
+            {"titulo": "A gestora", "partes": ["Ela entende o motivo da plataforma: uso responsável e dado protegido, numa empresa de defesa. Mesmo assim, diz: “A ferramenta de fora é mais rápida. Para a minha área, nada muda.” ", {"r": "Desejo", "b": "elem", "rot": "Falta"}, {"r": "Resistência", "b": "reac", "rot": "Reação"}], "porque": "A consciência está presente: ela sabe por que a mudança existe. Falta o desejo de participar dela. A resposta passa por mostrar o ganho no trabalho dela."},
+            {"titulo": "O analista sênior", "partes": ["Ele usou a plataforma nas primeiras semanas. Três meses depois, ninguém pergunta, ninguém mede e o relatório da área continua igual. Aos poucos, ele volta para a planilha. ", {"r": "Reforço", "b": "elem", "rot": "Falta"}, {"r": "Regressão", "b": "reac", "rot": "Reação"}], "porque": "Sem reforço, o jeito antigo volta. Medir o uso e reconhecer quem usa sustenta o que a capacitação começou."},
+            {"titulo": "A assistente administrativa", "partes": ["Soube da plataforma por um e-mail de sexta-feira. Na segunda, pergunta à colega: “Mais uma ferramenta? Para que isso serve aqui?” ", {"r": "Consciência", "b": "elem", "rot": "Falta"}, {"r": "Confusão", "b": "reac", "rot": "Reação"}], "porque": "Ninguém explicou por que o trabalho dela muda. É o primeiro elemento, e nenhum treinamento compensa a falta dele."},
+            {"titulo": "A engenheira", "partes": ["Fez a oficina e sabe formular o pedido. No fechamento do mês, com prazo curto, o resultado sai pior que o do jeito antigo, e ela refaz tudo à mão. ", {"r": "Habilidade", "b": "elem", "rot": "Falta"}, {"r": "Frustração", "b": "reac", "rot": "Reação"}], "porque": "Saber como fazer é conhecimento; fazer bem, sob pressão, no dia a dia, é habilidade. A habilidade vem da prática acompanhada, longe do prazo crítico."},
+            {"titulo": "O coordenador", "partes": ["Decidiu usar. Abre a plataforma e para diante da tela: não sabe que pedido fazer nem que dado pode colocar ali. ", {"r": "Conhecimento", "b": "elem", "rot": "Falta"}, {"r": "Ansiedade e medo", "b": "reac", "rot": "Reação"}], "porque": "Há consciência e desejo, mas falta o conhecimento de como fazer, e, numa empresa de defesa, do que é permitido. Um guia de bons pedidos e de dados permitidos responde a este elemento."}
+          ]
+        }
+      ]
+    }
+  ]
+}
