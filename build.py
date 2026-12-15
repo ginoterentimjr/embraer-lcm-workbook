@@ -10,7 +10,8 @@ _c = json.load(open(os.path.join(RAIZ, "conteudo.json"), encoding="utf-8"))
 ENCONTROS, CAMINHO = _c["encontros"], _c["caminho"]
 PROF = len(sys.argv) > 1 and sys.argv[1] == "professor"
 TITULO = "Lean Change Management · Embraer"
-CSS = open(os.path.join(RAIZ, "src", "estilo.css"), encoding="utf-8").read()
+import figuras as FG
+CSS = open(os.path.join(RAIZ, "src", "estilo.css"), encoding="utf-8").read() + FG.CSS
 JS = "\n".join(open(os.path.join(RAIZ, "src", f), encoding="utf-8").read() for f in ("app.js", "conta.js", "duvidas.js"))
 PAINEL_JS = open(os.path.join(RAIZ, "src", "painel.js"), encoding="utf-8").read()
 API = open(os.path.join(RAIZ, "api.txt"), encoding="utf-8").read().strip() if os.path.exists(os.path.join(RAIZ, "api.txt")) else ""
@@ -109,12 +110,14 @@ def bloco_html(b, enc):
     o = f'<section class="bloco" id="{b["id"]}" style="--tom:{b["tom"]}">'
     o += f'<div class="eyebrow"><span>{e(b["num"])} · {e(b["nome"].upper())}</span><i></i></div>'
     o += f'<div class="bloco__t"><span class="disco">{icone(IC_BLOCO[b["nome"]])}</span><h2>{b["titulo"]}</h2></div>'
+    _cr = FG.CRED.get(b['num'])
+    o += (f'<figure class="bloco__foto"><img src="{img_url("b" + b["num"] + ".jpg")}" alt="">' + (f'<figcaption>Foto: {e(_cr)}</figcaption>' if _cr else '') + '</figure>') if os.path.exists(os.path.join(RAIZ, 'src', 'img', 'b' + b['num'] + '.jpg')) else ''
     o += f'<p class="pergunta">{e(b["pergunta"])}</p>'
     o += '<div class="capaz"><b>Ao término deste bloco, você será capaz de:</b><ol>' + "".join(f"<li>{e(x)}</li>" for x in b["capaz"]) + "</ol></div>"
     for it in b["itens"]:
         t = it["t"]
         if t == "conceito":
-            o += f'<article class="conceito"><span class="tag">CONCEITO</span><h3>{e(it["titulo"])}</h3>{it["html"]}'
+            o += f'<article class="conceito"><span class="tag">CONCEITO</span><h3>{e(it["titulo"])}</h3>' + (FG.FIG[it['titulo']]() if it['titulo'] in FG.FIG else '') + it['html']
             if it.get("fonte"):
                 o += f'<p class="fonte">Fonte: {e(it["fonte"])}</p>'
             o += "</article>"
