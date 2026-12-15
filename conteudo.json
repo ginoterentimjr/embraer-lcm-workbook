@@ -480,23 +480,23 @@
      "tom": "#2F6B6F",
      "titulo": "Insights, opções <em>e experimentos</em>",
      "pergunta": "Como sair do que sabemos para um experimento que ensina?",
-     "constroi": "A paisagem com os campeões, uma opção escolhida com as cartas e o LEGO, e dois experimentos com medidas",
+     "constroi": "A paisagem com os campeões, as opções mais promissoras a partir das cartas e dois experimentos com medidas",
      "capaz": [
       "Identificar insights com a paisagem em LEGO e o campo de forças.",
-      "Gerar e escolher opções a partir das cartas e de modelos em LEGO.",
+      "Gerar e escolher as opções mais promissoras a partir da carta mais votada e do modelo do sucesso.",
       "Formular experimentos com hipótese, medida de resultado, medida de aprendizado e linha de base."
      ],
      "itens": [
       {
        "t": "conceito",
        "titulo": "A tríade do motor, passo a passo",
-       "html": "<div class=\"cards3\"><div><b>1 · Insights</b><p>O que sabemos? O que precisamos saber? Que suposições temos? Hoje: a rede de campeões em LEGO, na curva de Rogers, e o campo de forças por camada.</p></div><div><b>2 · Opções</b><p>O que poderíamos fazer, e que compromisso cada opção exige? Hoje: as cartas do jogo, as três mais votadas, um modelo de resposta por pessoa e a opção escolhida.</p></div><div><b>3 · Experimentos</b><p>Qual é a hipótese, quais são as medidas, por quanto tempo testar? Hoje: a emergência na paisagem, o cartão de experimento e a revisão por outra ilha.</p></div></div><p>Começar pelos insights é o antídoto da pressa: quem pula direto para a solução, ou pede a resposta à IA antes de entender o caso, pula a primeira estação do motor. Toda opção diz o compromisso que exige, e toda opção escolhida se transforma em experimento. Na revisão, uma decisão: pivotar, prosseguir ou pausar.</p>",
+       "html": "<div class=\"cards3\"><div><b>1 · Insights</b><p>O que sabemos? O que precisamos saber? Que suposições temos? Hoje: a rede de campeões em LEGO, na curva de Rogers, e o campo de forças por camada.</p></div><div><b>2 · Opções</b><p>O que poderíamos fazer, e que compromisso cada opção exige? Hoje: as cartas do jogo, a carta mais votada da ilha, a conversa diante do modelo do sucesso e até duas opções mais promissoras.</p></div><div><b>3 · Experimentos</b><p>Qual é a hipótese, quais são as medidas, por quanto tempo testar? Hoje: a emergência na paisagem, o cartão de experimento e a revisão por outra ilha.</p></div></div><p>Começar pelos insights é o antídoto da pressa: quem pula direto para a solução, ou pede a resposta à IA antes de entender o caso, pula a primeira estação do motor. Toda opção diz o compromisso que exige, e toda opção escolhida se transforma em experimento. Na revisão, uma decisão: pivotar, prosseguir ou pausar.</p>",
        "fonte": "Little, J. (2014). Lean Change Management. Happy Melly Express."
       },
       {
        "t": "conceito",
        "titulo": "O jogo das cartas: como acessar e o que fazer",
-       "html": "<p><b>Acesso.</b> No celular, pelo QR code do slide ou pelo endereço <b>link.ginoterentim.com/embraer-cartas</b>. Se a rede corporativa não abrir o endereço, use o celular fora do wi-fi. Na primeira tela, digite o nome da mudança da sua ilha.</p><div class=\"cards3\"><div><b>1 · Em silêncio</b><p>Marque até cinco cartas, tocando nelas. A pergunta que orienta a escolha: que pergunta precisa ser respondida hoje nesta mudança? A cor não importa.</p></div><div><b>2 · Ver Marcadas</b><p>No alto da tela, toque em Ver Marcadas e, dentro dele, em Salvar como PDF, para ficar com o arquivo.</p></div><div><b>3 · Na ilha</b><p>Cada pessoa diz só o número e a cor das cartas; o escriba conta por cor, as repetidas, e aponta as três mais votadas.</p></div></div><p>São 34 cartas do Change Management Game, da Management 3.0, em quatro cores: Ambiente (1 a 8), Pessoas (9 a 18), Rede (19 a 27) e Sistema (28 a 34). Depois, cada pessoa escolhe uma das três cartas mais votadas e constrói em LEGO um modelo que responde a ela; o modelo entra na paisagem, perto do ator que a resposta afeta, e se transforma numa opção escrita num post-it, com o compromisso que exige.</p>",
+       "html": "<p><b>Acesso.</b> No celular, pelo QR code do slide ou pelo endereço <b>link.ginoterentim.com/embraer-cartas</b>. Se a rede corporativa não abrir o endereço, use o celular fora do wi-fi. Na primeira tela, digite o nome da mudança da sua ilha.</p><div class=\"cards3\"><div><b>1 · Em silêncio</b><p>Marque até cinco cartas, tocando nelas. A pergunta que orienta a escolha: que pergunta mais chamou a sua atenção, porque precisa ser respondida para a mudança ter sucesso? A cor não importa.</p></div><div><b>2 · Ver Marcadas</b><p>No alto da tela, toque em Ver Marcadas e, dentro dele, em Salvar como PDF, para ficar com o arquivo.</p></div><div><b>3 · Na ilha</b><p>Cada pessoa diz só o número e a cor das cartas; o escriba conta por cor, as repetidas, e aponta a carta mais votada.</p></div></div><p>São 34 cartas do Change Management Game, da Management 3.0, em quatro cores: Ambiente (1 a 8), Pessoas (9 a 18), Rede (19 a 27) e Sistema (28 a 34). Depois, diante do modelo do sucesso, a ilha conversa: como a carta mais votada ajuda o modelo a acontecer na mudança? Cada pessoa escreve uma opção num post-it, com o compromisso que exige, e a ilha marca com estrela até duas opções mais promissoras, que seguem para os experimentos.</p>",
        "fonte": "Appelo, J. Change Management Game, Management 3.0."
       },
       {
