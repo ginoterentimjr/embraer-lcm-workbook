@@ -10,10 +10,10 @@
   ],
   [
    2,
-   "Dia 2 · Prática e framework",
+   "Dia 2 · Prática e experimentos",
    "15/12 · presencial",
    "#2F6B6F",
-   "Critérios, lentes e campeões, o motor completo em LEGO, a Tela e o framework",
+   "Critérios, lentes e campeões, o motor completo em LEGO e a Tela da Mudança",
    "Dia 2"
   ]
  ],
@@ -323,12 +323,12 @@
    "n": 2,
    "tom": "#2F6B6F",
    "data": "15 de dezembro de 2026",
-   "titulo": "Prática <em>e framework</em>",
-   "lede": "Critérios de sucesso a partir do modelo, as lentes de Rogers, Satir e ADKAR com a rede de campeões, o motor completo em LEGO, com insights, opções e experimentos, a Tela da Mudança e o framework da equipe.",
+   "titulo": "Prática <em>e experimentos</em>",
+   "lede": "Critérios de sucesso a partir do modelo, as lentes de Rogers, Satir e ADKAR com a rede de campeões, o motor completo em LEGO, com insights, opções e experimentos, e a Tela da Mudança.",
    "capaz": [
     "Definir critérios de sucesso com indicador, linha de base e faixas.",
     "Conduzir o motor completo, com insights, opções e experimentos com medidas.",
-    "Desenhar a Tela da Mudança da ilha, a estrutura da equipe e os princípios guia."
+    "Desenhar a Tela da Mudança da ilha."
    ],
    "blocos": [
     {
@@ -480,24 +480,24 @@
      "tom": "#2F6B6F",
      "titulo": "Insights, opções <em>e experimentos</em>",
      "pergunta": "Como sair do que sabemos para um experimento que ensina?",
-     "constroi": "A paisagem com os campeões, as opções mais promissoras a partir das cartas e dois experimentos com medidas",
+     "constroi": "A paisagem com os campeões, as opções na matriz de impacto e esforço e experimentos com medidas",
      "capaz": [
       "Identificar insights com a paisagem em LEGO e o campo de forças.",
-      "Gerar e escolher as opções mais promissoras a partir da carta mais votada e do modelo do sucesso.",
+      "Gerar opções diante do modelo do sucesso e posicioná-las em impacto e esforço.",
       "Formular experimentos com hipótese, medida de resultado, medida de aprendizado e linha de base."
      ],
      "itens": [
       {
        "t": "conceito",
        "titulo": "A tríade do motor, passo a passo",
-       "html": "<div class=\"cards3\"><div><b>1 · Insights</b><p>O que sabemos? O que precisamos saber? Que suposições temos? Hoje: a rede de campeões em LEGO, na curva de Rogers, e o campo de forças por camada.</p></div><div><b>2 · Opções</b><p>O que poderíamos fazer, e que compromisso cada opção exige? Hoje: as cartas do jogo, a carta mais votada da ilha, a conversa diante do modelo do sucesso e até duas opções mais promissoras.</p></div><div><b>3 · Experimentos</b><p>Qual é a hipótese, quais são as medidas, por quanto tempo testar? Hoje: a emergência na paisagem, o cartão de experimento e a revisão por outra ilha.</p></div></div><p>Começar pelos insights é o antídoto da pressa: quem pula direto para a solução, ou pede a resposta à IA antes de entender o caso, pula a primeira estação do motor. Toda opção diz o compromisso que exige, e toda opção escolhida se transforma em experimento. Na revisão, uma decisão: pivotar, prosseguir ou pausar.</p>",
+       "html": "<div class=\"cards3\"><div><b>1 · Insights</b><p>O que sabemos? O que precisamos saber? Que suposições temos? Hoje: a rede de campeões em LEGO, na curva de Rogers, e o campo de forças por camada.</p></div><div><b>2 · Opções</b><p>O que poderíamos fazer, e que compromisso cada opção exige? Hoje: as opções da ilha, diante do modelo do sucesso e da rede de campeões, posicionadas na matriz de impacto e esforço.</p></div><div><b>3 · Experimentos</b><p>Qual é a hipótese, quais são as medidas, por quanto tempo testar? Hoje: o cartão de experimento para as opções de Fazer primeiro e uma possível resposta por ilha.</p></div></div><p>Começar pelos insights é o antídoto da pressa: quem pula direto para a solução, ou pede a resposta à IA antes de entender o caso, pula a primeira estação do motor. Toda opção diz o compromisso que exige, e toda opção escolhida se transforma em experimento. Na revisão, uma decisão: pivotar, prosseguir ou pausar.</p>",
        "fonte": "Little, J. (2014). Lean Change Management. Happy Melly Express."
       },
       {
        "t": "conceito",
-       "titulo": "O jogo das cartas: como acessar e o que fazer",
-       "html": "<p><b>Acesso.</b> No celular, pelo QR code do slide ou pelo endereço <b>link.ginoterentim.com/embraer-cartas</b>. Se a rede corporativa não abrir o endereço, use o celular fora do wi-fi. Na primeira tela, digite o nome da mudança da sua ilha.</p><div class=\"cards3\"><div><b>1 · Em silêncio</b><p>Marque até cinco cartas, tocando nelas. A pergunta que orienta a escolha: que pergunta mais chamou a sua atenção, porque precisa ser respondida para a mudança ter sucesso? A cor não importa.</p></div><div><b>2 · Ver Marcadas</b><p>No alto da tela, toque em Ver Marcadas e, dentro dele, em Salvar como PDF, para ficar com o arquivo.</p></div><div><b>3 · Na ilha</b><p>Cada pessoa diz só o número e a cor das cartas; o escriba conta por cor, as repetidas, e aponta a carta mais votada.</p></div></div><p>São 34 cartas do Change Management Game, da Management 3.0, em quatro cores: Ambiente (1 a 8), Pessoas (9 a 18), Rede (19 a 27) e Sistema (28 a 34). Depois, diante do modelo do sucesso, a ilha conversa: como a carta mais votada ajuda o modelo a acontecer na mudança? Cada pessoa escreve uma opção num post-it, com o compromisso que exige, e a ilha marca com estrela até duas opções mais promissoras, que seguem para os experimentos.</p>",
-       "fonte": "Appelo, J. Change Management Game, Management 3.0."
+       "titulo": "A matriz de impacto e esforço",
+       "html": "<div class=\"cards3\"><div><b>Fazer primeiro</b><p>Alto impacto e baixo esforço: as opções que seguem para os experimentos.</p></div><div><b>Planejar</b><p>Alto impacto e alto esforço: entram no plano, em etapas.</p></div><div><b>Se sobrar tempo</b><p>Baixo impacto e baixo esforço: ficam na fila.</p></div><div><b>Deixar de lado</b><p>Baixo impacto e alto esforço: saem por decisão consciente.</p></div></div><p>Diante do modelo do sucesso e da rede de campeões, cada pessoa escreve opções que melhoram o funcionamento do modelo, uma por post-it. A ilha desenha a matriz no flip chart, com o impacto no eixo vertical e o esforço no horizontal, posiciona cada opção conversando e marca com estrela até duas opções de Fazer primeiro: são elas que viram experimentos.</p>",
+       "fonte": "Little, J. (2014). Lean Change Management. Happy Melly Express."
       },
       {
        "t": "conceito",
@@ -545,15 +545,15 @@
     {
      "id": "b7",
      "num": "07",
-     "nome": "O framework da equipe",
+     "nome": "A Tela da Mudança",
      "tom": "#4E6E8E",
-     "titulo": "A Tela da Mudança <em>e o framework da equipe</em>",
-     "pergunta": "Que estrutura sustenta a mudança quando a formação acabar?",
-     "constroi": "A Tela da Mudança da ilha, princípios guia e a estrutura em quatro frentes",
+     "titulo": "A Tela da Mudança <em>da ilha</em>",
+     "pergunta": "Que conversa a mudança da ilha precisa ter agora?",
+     "constroi": "A Tela da Mudança da ilha",
      "capaz": [
       "Escolher os campos da Tela da Mudança que a mudança da ilha precisa responder agora.",
-      "Desenhar a estrutura mínima viável da equipe: rede de agentes, papéis, sustentação e cadência.",
-      "Formular princípios guia simples."
+      "Relacionar a Tela aos experimentos e aos critérios de sucesso da ilha.",
+      "Identificar o que fica de fora da tela, como decisão consciente, para a próxima revisão."
      ],
      "itens": [
       {
@@ -563,25 +563,19 @@
        "fonte": "Little, J. (2014). Lean Change Management. Happy Melly Express."
       },
       {
-       "t": "conceito",
-       "titulo": "Rede de agentes e princípios guia",
-       "html": "<p>Uma equipe pequena não alcança uma organização inteira sozinha. A rede de agentes de mudança conduz a conversa para dentro das áreas: pessoas respeitadas pelos colegas, com tempo reconhecido e um canal direto com a equipe. Ela começa pelos campeões que as ilhas construíram de manhã. Os princípios guia simples orientam as decisões quando ninguém está olhando. Um bom princípio cabe numa frase, começa por um verbo e explicita a escolha e a renúncia.</p><div class=\"cards3\"><div><b>Patrocínio</b><p>Dá direção e remove obstáculos.</p></div><div><b>Equipe de mudança</b><p>Desenha, mede e aprende com os experimentos.</p></div><div><b>Rede de agentes</b><p>Conduz a conversa dentro das áreas.</p></div></div>",
-       "fonte": "Little, J. (2014). Lean Change Management. Happy Melly Express; material oficial do curso Lean Change Agent (leanchange.org)."
-      },
-      {
        "t": "reflexao",
        "titulo": "Para firmar o conceito",
        "campos": [
         {
          "k": "e2.b7.r1",
-         "rotulo": "Escreva um princípio guia para a equipe, com a escolha e a renúncia.",
+         "rotulo": "Que campo da Tela da Mudança a sua ilha precisa responder primeiro, e por quê?",
          "tipo": "area",
-         "ph": "Testar com quem vive a mudança antes de escalar. Escolha: … Renúncia: …",
+         "ph": "",
          "linhas": 3
         },
         {
          "k": "e2.b7.r2",
-         "rotulo": "Que papel da rede de agentes faz mais falta hoje na mudança que você acompanha?",
+         "rotulo": "O que ficou de fora da tela, e quando volta à conversa?",
          "tipo": "area",
          "ph": "",
          "linhas": 3

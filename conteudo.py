@@ -146,24 +146,24 @@ B5 = {
     "id": "b5", "num": "05", "nome": "O motor completo", "tom": T[5],
     "titulo": "Insights, opções <em>e experimentos</em>",
     "pergunta": "Como sair do que sabemos para um experimento que ensina?",
-    "constroi": "A paisagem com os campeões, as opções mais promissoras a partir das cartas e dois experimentos com medidas",
+    "constroi": "A paisagem com os campeões, as opções na matriz de impacto e esforço e experimentos com medidas",
     "capaz": ["Identificar insights com a paisagem em LEGO e o campo de forças.",
-              "Gerar e escolher as opções mais promissoras a partir da carta mais votada e do modelo do sucesso.",
+              "Gerar opções diante do modelo do sucesso e posicioná-las em impacto e esforço.",
               "Formular experimentos com hipótese, medida de resultado, medida de aprendizado e linha de base."],
     "itens": [
         {"t": "conceito", "titulo": "A tríade do motor, passo a passo",
          "html": cards(("1 · Insights", "O que sabemos? O que precisamos saber? Que suposições temos? Hoje: a rede de campeões em LEGO, na curva de Rogers, e o campo de forças por camada."),
-                       ("2 · Opções", "O que poderíamos fazer, e que compromisso cada opção exige? Hoje: as cartas do jogo, a carta mais votada da ilha, a conversa diante do modelo do sucesso e até duas opções mais promissoras."),
-                       ("3 · Experimentos", "Qual é a hipótese, quais são as medidas, por quanto tempo testar? Hoje: a emergência na paisagem, o cartão de experimento e a revisão por outra ilha."))
+                       ("2 · Opções", "O que poderíamos fazer, e que compromisso cada opção exige? Hoje: as opções da ilha, diante do modelo do sucesso e da rede de campeões, posicionadas na matriz de impacto e esforço."),
+                       ("3 · Experimentos", "Qual é a hipótese, quais são as medidas, por quanto tempo testar? Hoje: o cartão de experimento para as opções de Fazer primeiro e uma possível resposta por ilha."))
                  + "<p>Começar pelos insights é o antídoto da pressa: quem pula direto para a solução, ou pede a resposta à IA antes de entender o caso, pula a primeira estação do motor. Toda opção diz o compromisso que exige, e toda opção escolhida se transforma em experimento. Na revisão, uma decisão: pivotar, prosseguir ou pausar.</p>",
          "fonte": "Little, J. (2014). Lean Change Management. Happy Melly Express."},
-        {"t": "conceito", "titulo": "O jogo das cartas: como acessar e o que fazer",
-         "html": "<p><b>Acesso.</b> No celular, pelo QR code do slide ou pelo endereço <b>link.ginoterentim.com/embraer-cartas</b>. Se a rede corporativa não abrir o endereço, use o celular fora do wi-fi. Na primeira tela, digite o nome da mudança da sua ilha.</p>"
-                 + cards(("1 · Em silêncio", "Marque até cinco cartas, tocando nelas. A pergunta que orienta a escolha: que pergunta mais chamou a sua atenção, porque precisa ser respondida para a mudança ter sucesso? A cor não importa."),
-                         ("2 · Ver Marcadas", "No alto da tela, toque em Ver Marcadas e, dentro dele, em Salvar como PDF, para ficar com o arquivo."),
-                         ("3 · Na ilha", "Cada pessoa diz só o número e a cor das cartas; o escriba conta por cor, as repetidas, e aponta a carta mais votada."))
-                 + "<p>São 34 cartas do Change Management Game, da Management 3.0, em quatro cores: Ambiente (1 a 8), Pessoas (9 a 18), Rede (19 a 27) e Sistema (28 a 34). Depois, diante do modelo do sucesso, a ilha conversa: como a carta mais votada ajuda o modelo a acontecer na mudança? Cada pessoa escreve uma opção num post-it, com o compromisso que exige, e a ilha marca com estrela até duas opções mais promissoras, que seguem para os experimentos.</p>",
-         "fonte": "Appelo, J. Change Management Game, Management 3.0."},
+        {"t": "conceito", "titulo": "A matriz de impacto e esforço",
+         "html": cards(("Fazer primeiro", "Alto impacto e baixo esforço: as opções que seguem para os experimentos."),
+                       ("Planejar", "Alto impacto e alto esforço: entram no plano, em etapas."),
+                       ("Se sobrar tempo", "Baixo impacto e baixo esforço: ficam na fila."),
+                       ("Deixar de lado", "Baixo impacto e alto esforço: saem por decisão consciente."))
+                 + "<p>Diante do modelo do sucesso e da rede de campeões, cada pessoa escreve opções que melhoram o funcionamento do modelo, uma por post-it. A ilha desenha a matriz no flip chart, com o impacto no eixo vertical e o esforço no horizontal, posiciona cada opção conversando e marca com estrela até duas opções de Fazer primeiro: são elas que viram experimentos.</p>",
+         "fonte": "Little, J. (2014). Lean Change Management. Happy Melly Express."},
         {"t": "conceito", "titulo": "Métricas de experimentação",
          "html": cards(("Medida de resultado", "Vem dos critérios de sucesso da ilha. Exemplo, apenas ilustrativo: o uso semanal do assistente de 25% para 60%."),
                        ("Medida de aprendizado", "Aparece antes do resultado e avisa cedo se o caminho está certo. Exemplo: as dúvidas recorrentes caindo pela metade."),
@@ -221,23 +221,19 @@ B6 = {
     ]}
 
 B7 = {
-    "id": "b7", "num": "07", "nome": "O framework da equipe", "tom": T[7],
-    "titulo": "A Tela da Mudança <em>e o framework da equipe</em>",
-    "pergunta": "Que estrutura sustenta a mudança quando a formação acabar?",
-    "constroi": "A Tela da Mudança da ilha, princípios guia e a estrutura em quatro frentes",
+    "id": "b7", "num": "07", "nome": "A Tela da Mudança", "tom": T[7],
+    "titulo": "A Tela da Mudança <em>da ilha</em>",
+    "pergunta": "Que conversa a mudança da ilha precisa ter agora?",
+    "constroi": "A Tela da Mudança da ilha",
     "capaz": ["Escolher os campos da Tela da Mudança que a mudança da ilha precisa responder agora.",
-              "Desenhar a estrutura mínima viável da equipe: rede de agentes, papéis, sustentação e cadência.",
-              "Formular princípios guia simples."],
+              "Relacionar a Tela aos experimentos e aos critérios de sucesso da ilha.",
+              "Identificar o que fica de fora da tela, como decisão consciente, para a próxima revisão."],
     "itens": [
         {"t": "conceito", "titulo": "A Tela da Mudança",
          "html": "<p>A Tela da Mudança é uma conversa numa página só: até nove campos, escolhidos pela ilha entre dezoito cartões e dois em branco, com o que a próxima conversa com as áreas precisa responder. O que fica de fora segue ao lado da tela, como decisão consciente, e volta na revisão. O conteúdo de referência está no Dia 1, bloco 4: Contact, Bearing e Navigate, perspectivas e campo de forças.</p>",
          "fonte": "Little, J. (2014). Lean Change Management. Happy Melly Express."},
-        {"t": "conceito", "titulo": "Rede de agentes e princípios guia",
-         "html": "<p>Uma equipe pequena não alcança uma organização inteira sozinha. A rede de agentes de mudança conduz a conversa para dentro das áreas: pessoas respeitadas pelos colegas, com tempo reconhecido e um canal direto com a equipe. Ela começa pelos campeões que as ilhas construíram de manhã. Os princípios guia simples orientam as decisões quando ninguém está olhando. Um bom princípio cabe numa frase, começa por um verbo e explicita a escolha e a renúncia.</p>"
-                 + cards(("Patrocínio", "Dá direção e remove obstáculos."), ("Equipe de mudança", "Desenha, mede e aprende com os experimentos."), ("Rede de agentes", "Conduz a conversa dentro das áreas.")),
-         "fonte": "Little, J. (2014). Lean Change Management. Happy Melly Express; material oficial do curso Lean Change Agent (leanchange.org)."},
-        reflexao("e2.b7", [("Escreva um princípio guia para a equipe, com a escolha e a renúncia.", "Testar com quem vive a mudança antes de escalar. Escolha: … Renúncia: …"),
-                           ("Que papel da rede de agentes faz mais falta hoje na mudança que você acompanha?", "")]),
+        reflexao("e2.b7", [("Que campo da Tela da Mudança a sua ilha precisa responder primeiro, e por quê?", ""),
+                           ("O que ficou de fora da tela, e quando volta à conversa?", "")]),
     ]}
 
 B8 = {
@@ -260,7 +256,7 @@ B8 = {
 
 DOC = {
     "caminho": [[1, "Dia 1 · Base e alinhamento", "14/12 · presencial", T[1], "Gestão de mudanças, duas abordagens, o motor e a Tela da Mudança", "Dia 1"],
-                [2, "Dia 2 · Prática e framework", "15/12 · presencial", T[5], "Critérios, lentes e campeões, o motor completo em LEGO, a Tela e o framework", "Dia 2"]],
+                [2, "Dia 2 · Prática e experimentos", "15/12 · presencial", T[5], "Critérios, lentes e campeões, o motor completo em LEGO e a Tela da Mudança", "Dia 2"]],
     "encontros": [
         {"n": 1, "tom": T[1], "data": "14 de dezembro de 2026", "titulo": "Base <em>e alinhamento</em>",
          "lede": "O que é gestão de mudanças, a diferença entre resolver o problema e conduzir a adoção, por onde começa o Lean Change e como alinhar a mudança com quem vai vivê-la.",
@@ -268,11 +264,11 @@ DOC = {
                    "Escolher a abordagem a partir do tipo de problema e da adoção que a mudança pede.",
                    "Usar o motor Lean Change e a Tela da Mudança na mudança da sua ilha."],
          "blocos": [B1, B2, B3, B4]},
-        {"n": 2, "tom": T[5], "data": "15 de dezembro de 2026", "titulo": "Prática <em>e framework</em>",
-         "lede": "Critérios de sucesso a partir do modelo, as lentes de Rogers, Satir e ADKAR com a rede de campeões, o motor completo em LEGO, com insights, opções e experimentos, a Tela da Mudança e o framework da equipe.",
+        {"n": 2, "tom": T[5], "data": "15 de dezembro de 2026", "titulo": "Prática <em>e experimentos</em>",
+         "lede": "Critérios de sucesso a partir do modelo, as lentes de Rogers, Satir e ADKAR com a rede de campeões, o motor completo em LEGO, com insights, opções e experimentos, e a Tela da Mudança.",
          "capaz": ["Definir critérios de sucesso com indicador, linha de base e faixas.",
                    "Conduzir o motor completo, com insights, opções e experimentos com medidas.",
-                   "Desenhar a Tela da Mudança da ilha, a estrutura da equipe e os princípios guia."],
+                   "Desenhar a Tela da Mudança da ilha."],
          "blocos": [B8, B6, B5, B7]},
     ]}
 

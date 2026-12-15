@@ -35,7 +35,7 @@ def icone(nome, cor="#FFFFFF", tam=28, sw=1.8):
     return t.replace('stroke="currentColor"', f'stroke="{cor}"').replace('stroke-width="2"', f'stroke-width="{sw}"').replace("\n", "")
 
 IC_BLOCO = {"O que é gestão de mudanças": "route", "Duas abordagens": "split", "Por onde começar": "compass", "Alinhamento": "map-pin",
-            "Experimentos": "flask-conical", "Respostas e capacitação": "users", "O framework da equipe": "network",
+            "Experimentos": "flask-conical", "Respostas e capacitação": "users", "O framework da equipe": "network", "A Tela da Mudança": "layout-grid",
             "Critérios e encaminhamentos": "gauge", "Critérios de sucesso": "gauge", "Lentes e campeões": "users", "O motor completo": "flask-conical"}
 IC_ENC = {1: "sunrise", 2: "flag"}
 
