@@ -383,21 +383,21 @@
      "constroi": "Uma leitura por nível e a rede de campeões da ilha",
      "capaz": [
       "Ler as respostas à mudança sem o rótulo de resistência.",
-      "Usar uma lente por nível: Rogers, Satir e ADKAR.",
+      "Usar as lentes de cada nível: o 7S na organização, Rogers nos times, Satir e ADKAR nas pessoas.",
       "Identificar os campeões que aproximam da mudança quem ainda está longe."
      ],
      "itens": [
       {
        "t": "conceito",
        "titulo": "O centro de conceitos",
-       "html": "<p>As três estações do centro de conceitos, com correção automática, ficam em <b><a href=\"centros.html\">link.ginoterentim.com/embraer-centros</a></b>: Rogers na organização, Satir nos times e ADKAR nas pessoas. Oito minutos por estação, um post-it da ilha em cada folha antes do sino.</p>",
+       "html": "<p>As três estações do centro de conceitos, com correção automática, ficam em <b><a href=\"centros.html\">link.ginoterentim.com/embraer-centros</a></b>: Rogers nos times, Satir e ADKAR nas pessoas; na organização, a lente é o 7S do Dia 1. Oito minutos por estação, um post-it da ilha em cada folha antes do sino.</p>",
        "fonte": "Rogers, E. M. (2003). Diffusion of Innovations. 5. ed. Free Press. Satir, V. et al. (1991). The Satir Model. Hiatt, J. (2006). ADKAR. Prosci."
       },
       {
        "t": "conceito",
-       "titulo": "Uma lente por nível",
-       "html": "<div class=\"cards3\"><div><b>Organização · Rogers</b><p>A adoção se espalha por grupos: inovadores, adotantes iniciais, maioria inicial, maioria tardia e retardatários. Cada grupo pede um argumento diferente, e a passagem dos adotantes iniciais para a maioria é onde muitas adoções estagnam.</p></div><div><b>Times · Satir</b><p>Um elemento estranho desorganiza o status quo; segue-se um período de caos antes da ideia transformadora, da integração e do novo status quo.</p></div><div><b>Indivíduos · ADKAR</b><p>Consciência, desejo, conhecimento, habilidade e reforço. Quando um elemento falta, a reação muda: confusão, resistência, ansiedade, frustração ou regressão.</p></div></div><p>Resistência é um rótulo que esconde a informação. Uma reação costuma dizer que falta o porquê, o querer, o saber, o conseguir ou o que sustenta o novo jeito.</p>",
-       "fonte": "Rogers, E. M. (2003). Diffusion of Innovations. Satir, V. et al. (1991). The Satir Model. Hiatt, J. (2006). ADKAR. Prosci."
+       "titulo": "As lentes de cada nível",
+       "html": "<div class=\"cards3\"><div><b>Organização · 7S</b><p>Estratégia, estrutura e sistemas são os elementos rígidos; estilo, pessoas e habilidades, os flexíveis; os valores compartilhados ficam no centro. A mudança se sustenta quando os sete se alinham.</p></div><div><b>Times · Rogers</b><p>A adoção se espalha por grupos: inovadores, adotantes iniciais, maioria inicial, maioria tardia e retardatários. Cada grupo pede um argumento diferente, e a passagem dos adotantes iniciais para a maioria é onde muitas adoções estagnam.</p></div><div><b>Indivíduos · Satir</b><p>Um elemento estranho desorganiza o status quo; segue-se um período de caos antes da ideia transformadora, da integração e do novo status quo.</p></div><div><b>Indivíduos · ADKAR</b><p>Consciência, desejo, conhecimento, habilidade e reforço. Quando um elemento falta, a reação muda: confusão, resistência, ansiedade, frustração ou regressão.</p></div></div><p>Resistência é um rótulo que esconde a informação. Uma reação costuma dizer que falta o porquê, o querer, o saber, o conseguir ou o que sustenta o novo jeito.</p>",
+       "fonte": "Waterman, R. H.; Peters, T. J.; Phillips, J. R. (1980). Structure is not organization. Business Horizons, 23(3). Rogers, E. M. (2003). Diffusion of Innovations. Satir, V. et al. (1991). The Satir Model. Hiatt, J. (2006). ADKAR. Prosci."
       },
       {
        "t": "conceito",
@@ -450,12 +450,16 @@
          ],
          "pares": [
           [
-           "Difusão de Rogers",
+           "Sete elementos (7S)",
            "Organização"
           ],
           [
-           "Curva de Satir",
+           "Difusão de Rogers",
            "Times"
+          ],
+          [
+           "Curva de Satir",
+           "Indivíduos"
           ],
           [
            "ADKAR",
