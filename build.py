@@ -444,7 +444,29 @@ def centros_html():
             h += f'<p class="historia">{e(s["historia"])}</p>'
         for pt in s["partes"]:
             h += f'<div class="parte"><h2>{e(pt["titulo"])}</h2><p class="instr">{e(pt["instrucao"])}</p>'
-            if pt.get("curva"):
+            if pt.get("curva") == "rogers":
+                import math
+                X0, SD, BASE, ALT = 40, 95, 222, 160
+                def px(z): return X0 + (z + 3) * SD
+                def py(z): return BASE - ALT * math.exp(-z * z / 2)
+                faixas = [(-3, -2, "#7A3414", "2,5%"), (-2, -1, "#B04A1C", "13,5%"), (-1, 0, "#E5662C", "34%"), (0, 1, "#C9A24D", "34%"), (1, 3, "#E3D3B0", "16%")]
+                sv = ('<svg class="curva" viewBox="0 0 640 270" role="img" aria-label="Curva de adoção de Rogers com cinco segmentos numerados">'
+                      f'<line x1="34" y1="{BASE}" x2="620" y2="{BASE}" stroke="#8D8377" stroke-width="1.5"/>')
+                for i, (a, b, cor, pc) in enumerate(faixas):
+                    zs = [a + (b - a) * t / 40 for t in range(41)]
+                    pts = " ".join(f"{px(z):.1f},{py(z):.1f}" for z in zs)
+                    sv += f'<polygon points="{px(a):.1f},{BASE} {pts} {px(b):.1f},{BASE}" fill="{cor}" stroke="#fff" stroke-width="1.5"/>'
+                    zc = (a + b) / 2 if i not in (0, 4) else (a + b) / 2 + (0.35 if i == 0 else -0.45)
+                    cy = min(py(zc) - 22, BASE - 30)
+                    sv += (f'<circle cx="{px(zc):.1f}" cy="{cy:.1f}" r="14" fill="#2A211C"/>'
+                           f'<text x="{px(zc):.1f}" y="{cy + 5:.1f}" text-anchor="middle" font-size="14" font-weight="700" fill="#fff" font-family="Poppins">{i + 1}</text>'
+                           f'<text x="{px(zc):.1f}" y="{BASE + 22}" text-anchor="middle" font-size="14" font-weight="700" fill="#2A211C" font-family="Poppins">{pc}</text>')
+                xc = px(-1)
+                sv += (f'<line x1="{xc:.1f}" y1="{BASE}" x2="{xc:.1f}" y2="30" stroke="#2A211C" stroke-width="2" stroke-dasharray="5 5"/>'
+                       f'<text x="{xc - 8:.1f}" y="26" text-anchor="end" font-size="13" font-weight="700" fill="#2A211C" font-family="Poppins">passagem crítica</text>'
+                       f'<text x="610" y="{BASE + 44}" text-anchor="end" font-size="12" fill="#8D8377" font-family="Poppins">tempo de adoção</text></svg>')
+                h += sv
+            elif pt.get("curva"):
                 pts = [(95, 140), (178, 152), (262, 224), (330, 200), (430, 125), (560, 92)]
                 h += ('<svg class="curva" viewBox="0 0 640 260" role="img" aria-label="Curva de Satir com seis pontos numerados">'
                       '<line x1="34" y1="244" x2="620" y2="244" stroke="#8D8377" stroke-width="1.5"/><line x1="34" y1="244" x2="34" y2="40" stroke="#8D8377" stroke-width="1.5"/>'
