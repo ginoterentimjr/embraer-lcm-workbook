@@ -1,15 +1,15 @@
 {
-  "titulo": "Centro de conceitos: três lentes, três níveis",
+  "titulo": "Centro de conceitos: as lentes dos times e das pessoas",
   "estacoes": [
     {
       "id": "rogers",
       "n": 1,
       "lente": "Rogers",
-      "nivel": "Organização",
+      "nivel": "Times",
       "modelo": "Difusão de inovações",
       "cor": "#B04A1C",
       "icone": "network",
-      "pergunta": "Por onde a adoção se espalha na organização?",
+      "pergunta": "Por onde a adoção se espalha entre os times?",
       "postit": "Quem são os adotantes iniciais da mudança da sua ilha?",
       "fonte": "Rogers, E. M. (2003). Diffusion of Innovations. 5. ed. New York: Free Press. Moore, G. A. (1991). Crossing the Chasm. New York: HarperBusiness.",
       "partes": [
@@ -178,12 +178,12 @@
       "id": "satir",
       "n": 2,
       "lente": "Satir",
-      "nivel": "Times",
+      "nivel": "Indivíduos",
       "modelo": "Curva da mudança",
       "cor": "#6B4A6E",
       "icone": "users",
-      "pergunta": "Em que fase da mudança o time está?",
-      "postit": "Em que fase está hoje o time mais afetado pela mudança da sua ilha?",
+      "pergunta": "Em que fase da mudança a pessoa está?",
+      "postit": "Em que fase está hoje a pessoa mais afetada pela mudança da sua ilha?",
       "fonte": "Satir, V.; Banmen, J.; Gerber, J.; Gomori, M. (1991). The Satir Model. Palo Alto: Science and Behavior Books. Weinberg, G. M. (1997). Quality Software Management, v. 4.",
       "partes": [
         {

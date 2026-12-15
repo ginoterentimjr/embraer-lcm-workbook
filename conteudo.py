@@ -190,18 +190,19 @@ B6 = {
     "pergunta": "O que a reação das pessoas está dizendo sobre a mudança?",
     "constroi": "Uma leitura por nível e a rede de campeões da ilha",
     "capaz": ["Ler as respostas à mudança sem o rótulo de resistência.",
-              "Usar uma lente por nível: Rogers, Satir e ADKAR.",
+              "Usar as lentes de cada nível: o 7S na organização, Rogers nos times, Satir e ADKAR nas pessoas.",
               "Identificar os campeões que aproximam da mudança quem ainda está longe."],
     "itens": [
         {"t": "conceito", "titulo": "O centro de conceitos",
-         "html": "<p>As três estações do centro de conceitos, com correção automática, ficam em <b><a href=\"centros.html\">link.ginoterentim.com/embraer-centros</a></b>: Rogers na organização, Satir nos times e ADKAR nas pessoas. Oito minutos por estação, um post-it da ilha em cada folha antes do sino.</p>",
+         "html": "<p>As três estações do centro de conceitos, com correção automática, ficam em <b><a href=\"centros.html\">link.ginoterentim.com/embraer-centros</a></b>: Rogers nos times, Satir e ADKAR nas pessoas; na organização, a lente é o 7S do Dia 1. Oito minutos por estação, um post-it da ilha em cada folha antes do sino.</p>",
          "fonte": "Rogers, E. M. (2003). Diffusion of Innovations. 5. ed. Free Press. Satir, V. et al. (1991). The Satir Model. Hiatt, J. (2006). ADKAR. Prosci."},
-        {"t": "conceito", "titulo": "Uma lente por nível",
-         "html": cards(("Organização · Rogers", "A adoção se espalha por grupos: inovadores, adotantes iniciais, maioria inicial, maioria tardia e retardatários. Cada grupo pede um argumento diferente, e a passagem dos adotantes iniciais para a maioria é onde muitas adoções estagnam."),
-                       ("Times · Satir", "Um elemento estranho desorganiza o status quo; segue-se um período de caos antes da ideia transformadora, da integração e do novo status quo."),
+        {"t": "conceito", "titulo": "As lentes de cada nível",
+         "html": cards(("Organização · 7S", "Estratégia, estrutura e sistemas são os elementos rígidos; estilo, pessoas e habilidades, os flexíveis; os valores compartilhados ficam no centro. A mudança se sustenta quando os sete se alinham."),
+                       ("Times · Rogers", "A adoção se espalha por grupos: inovadores, adotantes iniciais, maioria inicial, maioria tardia e retardatários. Cada grupo pede um argumento diferente, e a passagem dos adotantes iniciais para a maioria é onde muitas adoções estagnam."),
+                       ("Indivíduos · Satir", "Um elemento estranho desorganiza o status quo; segue-se um período de caos antes da ideia transformadora, da integração e do novo status quo."),
                        ("Indivíduos · ADKAR", "Consciência, desejo, conhecimento, habilidade e reforço. Quando um elemento falta, a reação muda: confusão, resistência, ansiedade, frustração ou regressão."))
                  + "<p>Resistência é um rótulo que esconde a informação. Uma reação costuma dizer que falta o porquê, o querer, o saber, o conseguir ou o que sustenta o novo jeito.</p>",
-         "fonte": "Rogers, E. M. (2003). Diffusion of Innovations. Satir, V. et al. (1991). The Satir Model. Hiatt, J. (2006). ADKAR. Prosci."},
+         "fonte": "Waterman, R. H.; Peters, T. J.; Phillips, J. R. (1980). Structure is not organization. Business Horizons, 23(3). Rogers, E. M. (2003). Diffusion of Innovations. Satir, V. et al. (1991). The Satir Model. Hiatt, J. (2006). ADKAR. Prosci."},
         {"t": "conceito", "titulo": "A rede de campeões",
          "html": "<p>Rogers mostra que a adoção avança pelos líderes de opinião, concentrados entre os adotantes iniciais: a maioria adota quando vê colegas respeitados usando. Nas organizações, ele chama de <b>campeão</b> quem coloca o próprio peso a favor da inovação e vence a indiferença e a resistência. Na paisagem em LEGO, a ilha posiciona os atores na curva, em volta do modelo do sucesso, e escolhe os campeões: quem, perto do sucesso, aproxima quem ainda está longe. Os campeões de hoje de manhã voltam à tarde, na rede de agentes de mudança da equipe.</p>",
          "fonte": "Rogers, E. M. (2003). Diffusion of Innovations. 5. ed. Free Press, capítulos 8 e 10."},
@@ -216,7 +217,7 @@ B6 = {
         reflexao("e2.b6", [("Pense numa reação forte que você já ouviu sobre uma mudança. Que informação ela trazia: porquê, querer, saber, conseguir ou sustentar?", ""),
                            ("Quem são os campeões da mudança da sua ilha, e o que os faria ensinar os colegas?", "")],
                  {"rotulo": "Associe cada lente ao nível em que ela ajuda mais", "opcoes": ["Organização", "Times", "Indivíduos"],
-                  "pares": [["Difusão de Rogers", "Organização"], ["Curva de Satir", "Times"], ["ADKAR", "Indivíduos"]]}),
+                  "pares": [["Sete elementos (7S)", "Organização"], ["Difusão de Rogers", "Times"], ["Curva de Satir", "Indivíduos"], ["ADKAR", "Indivíduos"]]}),
     ]}
 
 B7 = {

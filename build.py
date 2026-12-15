@@ -427,7 +427,7 @@ def centros_html():
     k = lambda t: base64.b64encode(t.encode("utf-8")).decode()
     h = ('<div class="centros" data-centros><section data-hub>'
          '<section class="capa" style="--tom:#B04A1C"><p class="capa__k">DIA 2 · CENTRO DE CONCEITOS</p>'
-         '<h1>Três lentes, <em>três níveis</em></h1><p class="capa__l">Cada estação traz uma lente: Rogers para a organização, Satir para os times, ADKAR para as pessoas. '
+         '<h1>Três lentes, <em>dos times às pessoas</em></h1><p class="capa__l">Cada estação traz uma lente: Rogers para os times, Satir e ADKAR para as pessoas. Na organização, a lente é o 7S do Dia 1. '
          'Resolvam em ilha, cliquem em <b>Corrigir</b> e confiram. Antes de trocar de estação, colem o post-it na folha da estação.</p></section>'
          '<section class="bloco bloco--abre"><h2>Qual é a sua <em>ilha</em>?</h2><div class="ilhas">'
          + "".join(f'<button type="button" data-ilha="{e(i)}" aria-pressed="false">{e(i)}</button>' for i in ilhas) +

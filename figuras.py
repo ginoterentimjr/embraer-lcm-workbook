@@ -98,19 +98,19 @@ def tres_lentes():
     for z in (-2, -1, 0, 1):
         x = 15 + (z + 3) * 30
         c += f'<line x1="{x}" y1="{120 - 80 * math.exp(-z * z / 2):.1f}" x2="{x}" y2="120" stroke="var(--tom)" stroke-width="1.5"/>'
-    c += f'<text x="105" y="150" text-anchor="middle" {F} font-size="15" font-weight="700" fill="{TINTA}">Organização</text><text x="105" y="168" text-anchor="middle" {F} font-size="12" fill="{CINZA}">Rogers · difusão</text>'
+    c += f'<text x="105" y="150" text-anchor="middle" {F} font-size="15" font-weight="700" fill="{TINTA}">Times</text><text x="105" y="168" text-anchor="middle" {F} font-size="12" fill="{CINZA}">Rogers · difusão</text>'
     # Satir
     c += '<path d="M240 70 L290 70 C305 70 305 115 320 112 C335 108 340 60 350 85 C360 110 370 40 385 45 L430 45" fill="none" stroke="var(--tom)" stroke-width="2.5"/>'
     c += f'<circle cx="290" cy="70" r="5" fill="var(--tom)"/><text x="290" y="58" text-anchor="middle" {F} font-size="11" fill="{CINZA}">elemento estranho</text>'
     c += f'<text x="335" y="138" text-anchor="middle" {F} font-size="11" fill="{CINZA}">caos</text><text x="420" y="35" text-anchor="end" {F} font-size="11" fill="{CINZA}">novo patamar</text>'
-    c += f'<text x="335" y="160" text-anchor="middle" {F} font-size="15" font-weight="700" fill="{TINTA}">Times</text><text x="335" y="178" text-anchor="middle" {F} font-size="12" fill="{CINZA}">Satir · curva da mudança</text>'
+    c += f'<text x="335" y="160" text-anchor="middle" {F} font-size="15" font-weight="700" fill="{TINTA}">Indivíduos</text><text x="335" y="178" text-anchor="middle" {F} font-size="12" fill="{CINZA}">Satir · curva da mudança</text>'
     # ADKAR: degraus
     letras = "ADKAR"
     for i, l in enumerate(letras):
         x, h = 470 + i * 36, 22 + i * 18
         c += f'<rect x="{x}" y="{120 - h}" width="32" height="{h}" rx="5" fill="var(--tom)" opacity="{0.45 + i * 0.13:.2f}"/><text x="{x + 16}" y="{112}" text-anchor="middle" {F} font-size="14" font-weight="700" fill="#fff">{l}</text>'
     c += f'<text x="558" y="150" text-anchor="middle" {F} font-size="15" font-weight="700" fill="{TINTA}">Indivíduos</text><text x="558" y="168" text-anchor="middle" {F} font-size="12" fill="{CINZA}">ADKAR · cinco etapas</text>'
-    return _svg("0 0 660 185", c, "Três lentes: Rogers para a organização, Satir para os times e ADKAR para os indivíduos")
+    return _svg("0 0 660 185", c, "Lentes dos times e das pessoas: Rogers para os times, Satir e ADKAR para os indivíduos")
 
 
 def rede():
@@ -204,7 +204,7 @@ FIG = {
     "A tríade do motor, passo a passo": motor,
     "Métricas de experimentação": cartao_experimento,
     "A rede de campeões": campeoes,
-    "Uma lente por nível": tres_lentes,
+    "As lentes de cada nível": tres_lentes,
     "Rede de agentes e princípios guia": rede,
     "Seis dimensões e o método objetivo, sinal e métrica": seis_dimensoes,
 }
