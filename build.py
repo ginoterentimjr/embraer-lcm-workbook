@@ -35,7 +35,7 @@ def icone(nome, cor="#FFFFFF", tam=28, sw=1.8):
 
 IC_BLOCO = {"O que é gestão de mudanças": "route", "Duas abordagens": "split", "Por onde começar": "compass", "Alinhamento": "map-pin",
             "Experimentos": "flask-conical", "Respostas e capacitação": "users", "O framework da equipe": "network",
-            "Critérios e encaminhamentos": "gauge"}
+            "Critérios e encaminhamentos": "gauge", "Critérios de sucesso": "gauge", "Lentes e campeões": "users", "O motor completo": "flask-conical"}
 IC_ENC = {1: "sunrise", 2: "flag"}
 
 def campo(c):

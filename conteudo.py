@@ -143,66 +143,96 @@ B4 = {
     ]}
 
 B5 = {
-    "id": "b5", "num": "05", "nome": "Experimentos", "tom": T[5],
-    "titulo": "Experimentos e <em>mudanças viáveis mínimas</em>",
-    "pergunta": "Como testar uma mudança antes de escalar?",
-    "constroi": "Um experimento com hipótese, medida e escala controlada",
-    "capaz": ["Formular hipóteses de mudança com medida, prazo e escala controlada.",
-              "Classificar intervenções como truques, experimentos ou tarefas.",
-              "Relatar um experimento ao patrocínio em uma página."],
+    "id": "b5", "num": "05", "nome": "O motor completo", "tom": T[5],
+    "titulo": "Insights, opções <em>e experimentos</em>",
+    "pergunta": "Como sair do que sabemos para um experimento que ensina?",
+    "constroi": "A paisagem com os campeões, uma opção escolhida com as cartas e o LEGO, e dois experimentos com medidas",
+    "capaz": ["Identificar insights com a paisagem em LEGO e o campo de forças.",
+              "Gerar e escolher opções a partir das cartas e de modelos em LEGO.",
+              "Formular experimentos com hipótese, medida de resultado, medida de aprendizado e linha de base."],
     "itens": [
-        {"t": "conceito", "titulo": "A hipótese de mudança",
-         "html": "<p>Um experimento de mudança começa por uma hipótese no formato: <b>achamos que, se fizermos X, com tal grupo, o resultado será Y, e mediremos assim</b>. A escala controlada protege a organização e as pessoas: começa-se com quem quer testar, num prazo curto, com critério claro de continuar, ajustar ou parar.</p>"
-                 + cards(("Tarefa", "Baixa incerteza: realizar."), ("Experimento", "Incerteza moderada: aprender, em escala controlada e com medida."), ("Truque", "Incerteza extrema: tornar o problema visível.")),
+        {"t": "conceito", "titulo": "A tríade do motor, passo a passo",
+         "html": cards(("1 · Insights", "O que sabemos? O que precisamos saber? Que suposições temos? Hoje: a rede de campeões em LEGO, na curva de Rogers, e o campo de forças por camada."),
+                       ("2 · Opções", "O que poderíamos fazer, e que compromisso cada opção exige? Hoje: as cartas do jogo, as três mais votadas, um modelo de resposta por pessoa e a opção escolhida."),
+                       ("3 · Experimentos", "Qual é a hipótese, quais são as medidas, por quanto tempo testar? Hoje: a emergência na paisagem, o cartão de experimento e a revisão por outra ilha."))
+                 + "<p>Começar pelos insights é o antídoto da pressa: quem pula direto para a solução, ou pede a resposta à IA antes de entender o caso, pula a primeira estação do motor. Toda opção diz o compromisso que exige, e toda opção escolhida se transforma em experimento. Na revisão, uma decisão: pivotar, prosseguir ou pausar.</p>",
          "fonte": "Little, J. (2014). Lean Change Management. Happy Melly Express."},
+        {"t": "conceito", "titulo": "O jogo das cartas: como acessar e o que fazer",
+         "html": "<p><b>Acesso.</b> No celular, pelo QR code do slide ou pelo endereço <b>link.ginoterentim.com/embraer-cartas</b>. Se a rede corporativa não abrir o endereço, use o celular fora do wi-fi. Na primeira tela, digite o nome da mudança da sua ilha.</p>"
+                 + cards(("1 · Em silêncio", "Marque até cinco cartas, tocando nelas. A pergunta que orienta a escolha: que pergunta precisa ser respondida hoje nesta mudança? A cor não importa."),
+                         ("2 · Ver Marcadas", "No alto da tela, toque em Ver Marcadas e, dentro dele, em Salvar como PDF, para ficar com o arquivo."),
+                         ("3 · Na ilha", "Cada pessoa diz só o número e a cor das cartas; o escriba conta por cor, as repetidas, e aponta as três mais votadas."))
+                 + "<p>São 34 cartas do Change Management Game, da Management 3.0, em quatro cores: Ambiente (1 a 8), Pessoas (9 a 18), Rede (19 a 27) e Sistema (28 a 34). Depois, cada pessoa escolhe uma das três cartas mais votadas e constrói em LEGO um modelo que responde a ela; o modelo entra na paisagem, perto do ator que a resposta afeta, e se transforma numa opção escrita num post-it, com o compromisso que exige.</p>",
+         "fonte": "Appelo, J. Change Management Game, Management 3.0."},
+        {"t": "conceito", "titulo": "Métricas de experimentação",
+         "html": cards(("Medida de resultado", "Vem dos critérios de sucesso da ilha. Exemplo, apenas ilustrativo: o uso semanal do assistente de 25% para 60%."),
+                       ("Medida de aprendizado", "Aparece antes do resultado e avisa cedo se o caminho está certo. Exemplo: as dúvidas recorrentes caindo pela metade."),
+                       ("Linha de base", "Medida na semana zero, antes de começar. Sem ela, ninguém sabe se houve mudança."))
+                 + "<p>Toda medida de experimento tem linha de base, alvo e prazo. Quando o experimento envolve equipes diferentes, a comparação só é justa com a mesma medida, a mesma linha de base e o mesmo prazo para todas. O modelo de redação do cartão: <b>achamos que, se implementarmos esta opção, nós iremos resolver este problema, o que contribui para este comportamento que queremos obter, e saberemos que funciona quando observarmos estas medidas</b>. A mudança viável mínima mantém o risco controlado: um processo, uma localidade, uma equipe, de duas a seis semanas, reversível.</p>",
+         "fonte": "Little, J. (2014). Lean Change Management. Happy Melly Express; material oficial do curso Lean Change Agent (leanchange.org)."},
+        {"t": "conceito", "titulo": "O que as ilhas trouxeram no Dia 1",
+         "html": cards(("ELEVATE", "Parte do fechamento ainda é feita manualmente; a distância entre quem produz o número e quem decide com ele; o tempo entre o dado disponível e a decisão como métrica."),
+                       ("Adoção de IA", "Perfis diferentes, da gerência à área administrativa, com barreiras diferentes; uso responsável e confidencialidade numa empresa de defesa; nem todo grupo tem um benefício claro."),
+                       ("Produtos Digitais", "Produtos digitais ou eficiência?; muitas áreas sem dados de eficiência, e, sem linha de base, a mudança fica na retórica; a área de produtos chega como oportunidade, e não como território."))
+                 + "<p>Esses pontos são insumo para os insights, as opções e os experimentos de hoje. Uma pergunta por ilha, para começar: <b>e se uma etapa manual do fechamento fosse substituída numa só área, em quatro semanas?</b> <b>E se cada perfil começasse por uma tarefa real e permitida?</b> <b>E se a área medisse a eficiência do próprio processo antes de receber o produto?</b></p>",
+         "fonte": "Contribuições da turma no Dia 1, sem identificação de pessoas."},
         case("Serviços financeiros · IA", "Morgan Stanley, 2023 a 2024", "Testar cada uso antes de liberar",
              "<p>Ao implantar um assistente de IA generativa aos assessores financeiros, a Morgan Stanley adotou uma disciplina: cada caso de uso passa por avaliações com especialistas antes de ser liberado, começando por resumos e evoluindo para outros usos à medida que a equipe aprendia. O resultado relatado pela empresa é a adoção do assistente por mais de 98% das equipes de assessores.</p>",
              "Na adoção de IA, a confiança vem de testes visíveis e de critérios de qualidade definidos com quem usa.",
              "OpenAI, Morgan Stanley uses AI evals to shape the future of financial services; Morgan Stanley (2024), AI @ Morgan Stanley Debrief launch."),
-        reflexao("e2.b5", [("Escreva uma hipótese para a mudança da sua ilha: achamos que, se fizermos…, com…, o resultado será…, e mediremos assim…", "Achamos que, se…"),
-                           ("Que critério faria vocês pararem o experimento?", "")]),
+        reflexao("e2.b5", [("Escreva o experimento da sua ilha: achamos que, se…, nós iremos…, o que contribui para…, e saberemos que funciona quando…", "Achamos que, se…"),
+                           ("Qual é a medida de resultado, qual é a medida de aprendizado e qual é a linha de base?", "Resultado: … Aprendizado: … Linha de base: …")]),
     ]}
 
 B6 = {
-    "id": "b6", "num": "06", "nome": "Respostas e capacitação", "tom": T[6],
-    "titulo": "Respostas à mudança <em>e capacitação</em>",
+    "id": "b6", "num": "06", "nome": "Lentes e campeões", "tom": T[6],
+    "titulo": "Rogers, Satir, ADKAR <em>e a rede de campeões</em>",
     "pergunta": "O que a reação das pessoas está dizendo sobre a mudança?",
-    "constroi": "Uma leitura por nível e uma capacitação redesenhada",
+    "constroi": "Uma leitura por nível e a rede de campeões da ilha",
     "capaz": ["Ler as respostas à mudança sem o rótulo de resistência.",
               "Usar uma lente por nível: Rogers, Satir e ADKAR.",
-              "Redesenhar uma capacitação com o que se sabe sobre como o cérebro aprende."],
+              "Identificar os campeões que aproximam da mudança quem ainda está longe."],
     "itens": [
+        {"t": "conceito", "titulo": "O centro de conceitos",
+         "html": "<p>As três estações do centro de conceitos, com correção automática, ficam em <b><a href=\"centros.html\">link.ginoterentim.com/embraer-centros</a></b>: Rogers na organização, Satir nos times e ADKAR nas pessoas. Oito minutos por estação, um post-it da ilha em cada folha antes do sino.</p>",
+         "fonte": "Rogers, E. M. (2003). Diffusion of Innovations. 5. ed. Free Press. Satir, V. et al. (1991). The Satir Model. Hiatt, J. (2006). ADKAR. Prosci."},
         {"t": "conceito", "titulo": "Uma lente por nível",
-         "html": cards(("Organização · Rogers", "A adoção se espalha por grupos: inovadores, adotantes iniciais, maioria inicial, maioria tardia e retardatários. Cada grupo pede um argumento diferente."),
-                       ("Times · Satir", "Um elemento estranho desorganiza o status quo; segue-se um período de caos antes da integração e do novo patamar."),
-                       ("Indivíduos · ADKAR", "Consciência, desejo, conhecimento, habilidade e reforço: cada pessoa passa pelas cinco etapas."))
+         "html": cards(("Organização · Rogers", "A adoção se espalha por grupos: inovadores, adotantes iniciais, maioria inicial, maioria tardia e retardatários. Cada grupo pede um argumento diferente, e a passagem dos adotantes iniciais para a maioria é onde muitas adoções estagnam."),
+                       ("Times · Satir", "Um elemento estranho desorganiza o status quo; segue-se um período de caos antes da ideia transformadora, da integração e do novo status quo."),
+                       ("Indivíduos · ADKAR", "Consciência, desejo, conhecimento, habilidade e reforço. Quando um elemento falta, a reação muda: confusão, resistência, ansiedade, frustração ou regressão."))
                  + "<p>Resistência é um rótulo que esconde a informação. Uma reação costuma dizer que falta o porquê, o querer, o saber, o conseguir ou o que sustenta o novo jeito.</p>",
          "fonte": "Rogers, E. M. (2003). Diffusion of Innovations. Satir, V. et al. (1991). The Satir Model. Hiatt, J. (2006). ADKAR. Prosci."},
+        {"t": "conceito", "titulo": "A rede de campeões",
+         "html": "<p>Rogers mostra que a adoção avança pelos líderes de opinião, concentrados entre os adotantes iniciais: a maioria adota quando vê colegas respeitados usando. Nas organizações, ele chama de <b>campeão</b> quem coloca o próprio peso a favor da inovação e vence a indiferença e a resistência. Na paisagem em LEGO, a ilha posiciona os atores na curva, em volta do modelo do sucesso, e escolhe os campeões: quem, perto do sucesso, aproxima quem ainda está longe. Os campeões de hoje de manhã voltam à tarde, na rede de agentes de mudança da equipe.</p>",
+         "fonte": "Rogers, E. M. (2003). Diffusion of Innovations. 5. ed. Free Press, capítulos 8 e 10."},
         case("Saúde pública · difusão", "Los Molinas, Peru", "Uma boa ideia que não se difundiu",
              "<p>Everett Rogers abre o seu livro clássico com o caso de uma vila no Peru em que uma agente de saúde trabalhou por dois anos para convencer as famílias a ferver a água de beber. A prática era simples e salvaria vidas, e ainda assim poucas famílias a adotaram: ferver a água contrariava crenças locais sobre alimentos quentes e frios, e a agente se apoiou em quem tinha pouca influência na comunidade.</p>",
              "A difusão depende de quem adota primeiro e de como a mudança conversa com as crenças de cada grupo.",
              "Rogers, E. M. (2003). Diffusion of Innovations, 5ª ed., capítulo 1."),
-        case("Biotecnologia · IA", "Moderna, 2023 a 2024", "Capacitação individual, coletiva e estrutural",
+        case("Biotecnologia · IA", "Moderna, 2023 a 2024", "Uma rede interna de campeões",
              "<p>Para estender a IA generativa a toda a empresa, a Moderna combinou três frentes: treinamentos e escuta individual, um concurso de prompts que revelou cerca de cem usuários avançados, organizados como uma rede interna de campeões, e o envolvimento do presidente e do comitê executivo. Dois meses depois de adotar o ChatGPT Enterprise, a empresa contava 750 GPTs criados pelas áreas.</p>",
-             "A capacitação ganha escala quando quem aprende primeiro passa a ensinar os colegas.",
+             "A capacitação ganha escala quando quem aprende primeiro passa a ensinar os colegas. Para aprofundar a capacitação que permanece, volte à página 12 da apostila, marcada com asterisco.",
              "OpenAI, Moderna case study."),
         reflexao("e2.b6", [("Pense numa reação forte que você já ouviu sobre uma mudança. Que informação ela trazia: porquê, querer, saber, conseguir ou sustentar?", ""),
-                           ("Quem seriam os adotantes iniciais da mudança da sua ilha, e o que os faria ensinar os colegas?", "")],
+                           ("Quem são os campeões da mudança da sua ilha, e o que os faria ensinar os colegas?", "")],
                  {"rotulo": "Associe cada lente ao nível em que ela ajuda mais", "opcoes": ["Organização", "Times", "Indivíduos"],
                   "pares": [["Difusão de Rogers", "Organização"], ["Curva de Satir", "Times"], ["ADKAR", "Indivíduos"]]}),
     ]}
 
 B7 = {
     "id": "b7", "num": "07", "nome": "O framework da equipe", "tom": T[7],
-    "titulo": "A estrutura mínima viável <em>da equipe de mudança</em>",
+    "titulo": "A Tela da Mudança <em>e o framework da equipe</em>",
     "pergunta": "Que estrutura sustenta a mudança quando a formação acabar?",
-    "constroi": "Papéis, rede de agentes, cadência e princípios guia",
-    "capaz": ["Relacionar os elementos de uma estratégia de mudança aos artefatos construídos.",
-              "Desenhar a estrutura mínima viável da equipe.",
+    "constroi": "A Tela da Mudança da ilha, princípios guia e a estrutura em quatro frentes",
+    "capaz": ["Escolher os campos da Tela da Mudança que a mudança da ilha precisa responder agora.",
+              "Desenhar a estrutura mínima viável da equipe: rede de agentes, papéis, sustentação e cadência.",
               "Formular princípios guia simples."],
     "itens": [
+        {"t": "conceito", "titulo": "A Tela da Mudança",
+         "html": "<p>A Tela da Mudança é uma conversa numa página só: até nove campos, escolhidos pela ilha entre dezoito cartões e dois em branco, com o que a próxima conversa com as áreas precisa responder. O que fica de fora segue ao lado da tela, como decisão consciente, e volta na revisão. O conteúdo de referência está no Dia 1, bloco 4: Contact, Bearing e Navigate, perspectivas e campo de forças.</p>",
+         "fonte": "Little, J. (2014). Lean Change Management. Happy Melly Express."},
         {"t": "conceito", "titulo": "Rede de agentes e princípios guia",
-         "html": "<p>Uma equipe pequena não alcança uma organização inteira sozinha. A rede de agentes de mudança conduz a conversa para dentro das áreas: pessoas respeitadas pelos colegas, com tempo reconhecido e um canal direto com a equipe. Os princípios guia simples orientam as decisões quando ninguém está olhando. Um bom princípio cabe numa frase, começa por um verbo e explicita a escolha e a renúncia.</p>"
+         "html": "<p>Uma equipe pequena não alcança uma organização inteira sozinha. A rede de agentes de mudança conduz a conversa para dentro das áreas: pessoas respeitadas pelos colegas, com tempo reconhecido e um canal direto com a equipe. Ela começa pelos campeões que as ilhas construíram de manhã. Os princípios guia simples orientam as decisões quando ninguém está olhando. Um bom princípio cabe numa frase, começa por um verbo e explicita a escolha e a renúncia.</p>"
                  + cards(("Patrocínio", "Dá direção e remove obstáculos."), ("Equipe de mudança", "Desenha, mede e aprende com os experimentos."), ("Rede de agentes", "Conduz a conversa dentro das áreas.")),
          "fonte": "Little, J. (2014). Lean Change Management. Happy Melly Express; material oficial do curso Lean Change Agent (leanchange.org)."},
         reflexao("e2.b7", [("Escreva um princípio guia para a equipe, com a escolha e a renúncia.", "Testar com quem vive a mudança antes de escalar. Escolha: … Renúncia: …"),
@@ -210,26 +240,26 @@ B7 = {
     ]}
 
 B8 = {
-    "id": "b8", "num": "08", "nome": "Critérios e encaminhamentos", "tom": T[8],
-    "titulo": "Critérios de sucesso <em>e encaminhamentos</em>",
+    "id": "b8", "num": "08", "nome": "Critérios de sucesso", "tom": T[8],
+    "titulo": "Critérios de sucesso <em>a partir do modelo</em>",
     "pergunta": "Como saber, em um ou dois meses, que a mudança funcionou?",
     "constroi": "Critérios com indicador, linha de base e faixas de tolerância",
     "capaz": ["Definir critérios de sucesso com indicador, linha de base e faixas de tolerância.",
               "Relacionar os critérios às seis dimensões da turma.",
-              "Definir encaminhamentos com responsável, data e critério de conclusão."],
+              "Construir os critérios a partir do modelo compartilhado do sucesso."],
     "itens": [
         {"t": "conceito", "titulo": "Seis dimensões e o método objetivo, sinal e métrica",
          "html": cards(("Adoção", "Quantas pessoas usam o novo jeito."), ("Engajamento das áreas", "Quanto as áreas participam e propõem."), ("Equipe do produto", "Quanto o time do produto aprende com o uso."),
                        ("Capacitação", "Quanto as pessoas sabem e conseguem fazer."), ("Uniformidade", "Quanto o uso é consistente entre áreas."), ("Autonomia", "Quanto as áreas seguem sem apoio constante."))
-                 + "<p>No Google, Kerry Rodden, Hilary Hutchinson e Xin Fu propuseram o HEART: felicidade, engajamento, adoção, retenção e sucesso na tarefa. O ponto mais útil do método é a sequência <b>objetivo, sinal e métrica</b>: primeiro o que se quer, depois o comportamento que mostra que está acontecendo e, só então, o número.</p>",
+                 + "<p>No Google, Kerry Rodden, Hilary Hutchinson e Xin Fu propuseram o HEART: felicidade, engajamento, adoção, retenção e sucesso na tarefa. O ponto mais útil do método é a sequência <b>objetivo, sinal e métrica</b>: primeiro o que se quer, depois o comportamento que mostra que está acontecendo e, só então, o número. Cada critério ganha faixas de tolerância: insucesso, atenção e sucesso, e cada faixa diz o que a equipe faz se o número cair nela. Os critérios de hoje cedo são a medida de resultado dos experimentos da manhã.</p>",
          "fonte": "Rodden, K.; Hutchinson, H.; Fu, X. (2010). Measuring the user experience on a large scale. CHI 2010."},
         reflexao("e2.b8", [("Para uma das seis dimensões, escreva o objetivo, o sinal e a métrica.", "Objetivo: … Sinal: … Métrica: …"),
-                           ("Que encaminhamento você assume ao sair da formação, com data e critério de conclusão?", "")]),
+                           ("Que critério da sua ilha serve de medida de resultado para um experimento?", "")]),
     ]}
 
 DOC = {
     "caminho": [[1, "Dia 1 · Base e alinhamento", "14/12 · presencial", T[1], "Gestão de mudanças, duas abordagens, o motor e a Tela da Mudança", "Dia 1"],
-                [2, "Dia 2 · Prática e framework", "15/12 · presencial", T[5], "Experimentos, respostas, o framework da equipe e os critérios", "Dia 2"]],
+                [2, "Dia 2 · Prática e framework", "15/12 · presencial", T[5], "Critérios, lentes e campeões, o motor completo em LEGO, a Tela e o framework", "Dia 2"]],
     "encontros": [
         {"n": 1, "tom": T[1], "data": "14 de dezembro de 2026", "titulo": "Base <em>e alinhamento</em>",
          "lede": "O que é gestão de mudanças, a diferença entre resolver o problema e conduzir a adoção, por onde começa o Lean Change e como alinhar a mudança com quem vai vivê-la.",
@@ -238,11 +268,11 @@ DOC = {
                    "Usar o motor Lean Change e a Tela da Mudança na mudança da sua ilha."],
          "blocos": [B1, B2, B3, B4]},
         {"n": 2, "tom": T[5], "data": "15 de dezembro de 2026", "titulo": "Prática <em>e framework</em>",
-         "lede": "Experimentos em escala controlada, a leitura das respostas à mudança, a capacitação que funciona, a estrutura da equipe e os critérios de sucesso.",
-         "capaz": ["Formular e relatar experimentos de mudança com hipótese e medida.",
-                   "Ler as respostas à mudança por nível e redesenhar uma capacitação.",
-                   "Definir a estrutura da equipe, os princípios guia e os critérios de sucesso."],
-         "blocos": [B5, B6, B7, B8]},
+         "lede": "Critérios de sucesso a partir do modelo, as lentes de Rogers, Satir e ADKAR com a rede de campeões, o motor completo em LEGO, com insights, opções e experimentos, a Tela da Mudança e o framework da equipe.",
+         "capaz": ["Definir critérios de sucesso com indicador, linha de base e faixas.",
+                   "Conduzir o motor completo, com insights, opções e experimentos com medidas.",
+                   "Desenhar a Tela da Mudança da ilha, a estrutura da equipe e os princípios guia."],
+         "blocos": [B8, B6, B5, B7]},
     ]}
 
 json.dump(DOC, open("conteudo.json", "w"), ensure_ascii=False, indent=1)
