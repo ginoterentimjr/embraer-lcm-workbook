@@ -154,7 +154,7 @@ B5 = {
         {"t": "conceito", "titulo": "A tríade do motor, passo a passo",
          "html": cards(("1 · Insights", "O que sabemos? O que precisamos saber? Que suposições temos? Hoje: a rede de campeões em LEGO, na curva de Rogers, e o campo de forças por camada."),
                        ("2 · Opções", "O que poderíamos fazer, e que compromisso cada opção exige? Hoje: as opções da ilha, diante do modelo do sucesso e da rede de campeões, posicionadas na matriz de impacto e esforço."),
-                       ("3 · Experimentos", "Qual é a hipótese, quais são as medidas, por quanto tempo testar? Hoje: o cartão de experimento para as opções de Fazer primeiro e uma possível resposta por ilha."))
+                       ("3 · Experimentos", "Qual é a hipótese, quais são as medidas, por quanto tempo testar? Hoje: o portfólio de experimentos da opção de Fazer primeiro, priorizado pelo aprendizado que destrava os outros."))
                  + "<p>Começar pelos insights é o antídoto da pressa: quem pula direto para a solução, ou pede a resposta à IA antes de entender o caso, pula a primeira estação do motor. Toda opção diz o compromisso que exige, e toda opção escolhida se transforma em experimento. Na revisão, uma decisão: pivotar, prosseguir ou pausar.</p>",
          "fonte": "Little, J. (2014). Lean Change Management. Happy Melly Express."},
         {"t": "conceito", "titulo": "A matriz de impacto e esforço",
@@ -223,7 +223,7 @@ B6 = {
 B7 = {
     "id": "b7", "num": "07", "nome": "A Tela da Mudança", "tom": T[7],
     "titulo": "A Tela da Mudança <em>da ilha</em>",
-    "pergunta": "Que conversa a mudança da ilha precisa ter agora?",
+    "pergunta": "Qual é o menor plano viável para descobrir o que importa e medir o que, de fato, conduz aos benefícios da mudança?",
     "constroi": "A Tela da Mudança da ilha",
     "capaz": ["Escolher os campos da Tela da Mudança que a mudança da ilha precisa responder agora.",
               "Relacionar a Tela aos experimentos e aos critérios de sucesso da ilha.",
